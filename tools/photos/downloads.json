@@ -1,0 +1,1392 @@
+[
+ {
+  "file": "File:Lactobacillus delbrueckii subsp. bulgaricus in yogurt.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lactobacillus_delbrueckii_subsp._bulgaricus_in_yogurt.jpg",
+  "bytes": 1626760,
+  "licence": "CC BY 4.0",
+  "author": "Bondarev.gal",
+  "need": "Bacteria from curd or yoghurt (Lactobacillus)",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:S cerevisiae under DIC microscopy.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/S_cerevisiae_under_DIC_microscopy.jpg",
+  "bytes": 624429,
+  "licence": "Public domain",
+  "author": "Masur",
+  "need": "Yeast, one-celled fungus",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Mouldy bread.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mouldy_bread.jpg",
+  "bytes": 1195124,
+  "licence": "CC BY-SA 2.0",
+  "author": "Matt Wharton",
+  "need": "Bread mould on bread",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Sporangium and sporangiophore of Rhizopus – 400x.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Sporangium_and_sporangiophore_of_Rhizopus_%E2%80%93_400x.jpg",
+  "bytes": 161994,
+  "licence": "CC0",
+  "author": "Arpitoon",
+  "need": "Bread mould threads and spore cases, many-celled fungus",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Paramecium caudatum (248 06) Native preparation.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Paramecium_caudatum_%28248_06%29_Native_preparation.jpg",
+  "bytes": 2300103,
+  "licence": "CC BY-SA 3.0",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "need": "Protozoa",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Spirogyra (248 00) Native preparation.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Spirogyra_%28248_00%29_Native_preparation.jpg",
+  "bytes": 1700135,
+  "licence": "CC BY-SA 3.0",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "need": "Microalga (Spirogyra)",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Clover root nodules.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Clover_root_nodules.jpg",
+  "bytes": 2484463,
+  "licence": "CC BY-SA 4.0",
+  "author": "Bwiltz",
+  "need": "Root nodules (Rhizobium), also for the Root lesson",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:TMV under TEM.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/TMV_under_TEM.png",
+  "bytes": 965334,
+  "licence": "CC BY-SA 4.0",
+  "author": "The International Committee on Taxonomy of Viruses",
+  "need": "Virus (no cell structure)",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Curd in a traditional Manipuri earthen pot.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Curd_in_a_traditional_Manipuri_earthen_pot.JPG",
+  "bytes": 2738419,
+  "licence": "CC BY-SA 4.0",
+  "author": "Goumisao",
+  "need": "Curd",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Craisin bread dough.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Craisin_bread_dough.jpg",
+  "bytes": 4470998,
+  "licence": "CC BY 2.0",
+  "author": "Ruth Hartnup",
+  "need": "Risen dough",
+  "lesson": "Microbes",
+  "pilot": false
+ },
+ {
+  "file": "File:Mitosis (261 13) Pressed; root meristem of onion (cells in prophase, metaphase, anaphase, telophase).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mitosis_%28261_13%29_Pressed%3B_root_meristem_of_onion_%28cells_in_prophase%2C_metaphase%2C_anaphase%2C_telophase%29.jpg",
+  "bytes": 1426135,
+  "licence": "CC BY-SA 3.0",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "need": "Onion root tip showing stages of mitosis",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:Apical Meristem in Allium Root Tip (34886443100).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Apical_Meristem_in_Allium_Root_Tip_%2834886443100%29.jpg",
+  "bytes": 1669420,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Root tip dividing zone, low power (also Plant tissues and Root)",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:Meiosis (261 36)- Dividing pollen mother cells M I, A I, T I (metaphase I, anaphase I, telophase I) - Lilium plant.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Meiosis_%28261_36%29-_Dividing_pollen_mother_cells_M_I%2C_A_I%2C_T_I_%28metaphase_I%2C_anaphase_I%2C_telophase_I%29_-_Lilium_plant.jpg",
+  "bytes": 1239148,
+  "licence": "CC BY-SA 3.0",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "need": "Meiosis in lily pollen mother cells",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:Lilium anther 2 L.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Lilium_anther_2_L.jpg",
+  "bytes": 231648,
+  "licence": "CC BY-SA 4.0",
+  "author": "Jon Houseman",
+  "need": "Four cells after meiosis (pollen tetrads)",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:NHGRI human male karyotype.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/NHGRI_human_male_karyotype.png",
+  "bytes": 400120,
+  "licence": "Public domain",
+  "author": "Courtesy: National Human Genome Research Institute",
+  "need": "Human chromosomes",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:Entamoeba histolytica binary fission.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Entamoeba_histolytica_binary_fission.jpg",
+  "bytes": 112278,
+  "licence": "CC BY-SA 4.0",
+  "author": "Juan Carlos Fonseca Mata",
+  "need": "Binary fission",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:Mature Plasmodium malariae schizont PHIL 2715 lores.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Mature_Plasmodium_malariae_schizont_PHIL_2715_lores.jpg",
+  "bytes": 534951,
+  "licence": "Public domain",
+  "author": "Photo Credit: Content Providers: CDC/Dr. Mae Melvin",
+  "need": "Multiple fission (Plasmodium schizont)",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:Low-grade colorectal adenocarcinoma, low mag.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Low-grade_colorectal_adenocarcinoma%2C_low_mag.jpg",
+  "bytes": 7340447,
+  "licence": "CC BY-SA 4.0",
+  "author": "CoRus13",
+  "need": "Cancer beside normal tissue",
+  "lesson": "Cell division",
+  "pilot": false
+ },
+ {
+  "file": "File:Cortex Parenchyma in Herbaceous Dicot Ranunculus (34758991731).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Cortex_Parenchyma_in_Herbaceous_Dicot_Ranunculus_%2834758991731%29.jpg",
+  "bytes": 1259616,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Parenchyma",
+  "lesson": "Plant tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Herbaceous Dicot Stem Collenchyma in Hypodermis of Older Helianthus (35479360870).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Herbaceous_Dicot_Stem_Collenchyma_in_Hypodermis_of_Older_Helianthus_%2835479360870%29.jpg",
+  "bytes": 1018552,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Collenchyma",
+  "lesson": "Plant tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Angiosperm Morphology Midrib Sclerenchyma in Ligustrum (36198196584).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Angiosperm_Morphology_Midrib_Sclerenchyma_in_Ligustrum_%2836198196584%29.jpg",
+  "bytes": 1341595,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Sclerenchyma",
+  "lesson": "Plant tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Herbaceous Dicot Stem Xylem Vessels Cucurbita (35463815631).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Herbaceous_Dicot_Stem_Xylem_Vessels_Cucurbita_%2835463815631%29.jpg",
+  "bytes": 1225463,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Xylem vessels, long section",
+  "lesson": "Plant tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Herbaceous Dicot Stem Tangential Section Sieve Tubes in Cucurbita (35207524520).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Herbaceous_Dicot_Stem_Tangential_Section_Sieve_Tubes_in_Cucurbita_%2835207524520%29.jpg",
+  "bytes": 989802,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Phloem sieve tubes",
+  "lesson": "Plant tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Stomata in lower epidermis of mesophyte leaf (34634953011).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Stomata_in_lower_epidermis_of_mesophyte_leaf_%2834634953011%29.jpg",
+  "bytes": 939230,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Epidermis with stomata",
+  "lesson": "Plant tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Herbaceous Dicot Stem Collateral Vascular Bundle in Young Helianthus (36834309183).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Herbaceous_Dicot_Stem_Collateral_Vascular_Bundle_in_Young_Helianthus_%2836834309183%29.jpg",
+  "bytes": 1535827,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Where xylem and phloem sit (stem bundle)",
+  "lesson": "Plant tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Epithelial Tissues Simple Squamous Epithelium (41722161301).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Epithelial_Tissues_Simple_Squamous_Epithelium_%2841722161301%29.jpg",
+  "bytes": 1201821,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Epithelium, flat (squamous)",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Epithelial Tissues Simple Columnar Epithelium (27854452618).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Epithelial_Tissues_Simple_Columnar_Epithelium_%2827854452618%29.jpg",
+  "bytes": 939109,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Epithelium, cube and column shaped",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Muscle Tissue Cross Section Whole Skeletal Muscle (28089117818).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Muscle_Tissue_Cross_Section_Whole_Skeletal_Muscle_%2828089117818%29.jpg",
+  "bytes": 1100327,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Striated (skeletal) muscle",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Muscle Tissue Teased Smooth (28024315638).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Muscle_Tissue_Teased_Smooth_%2828024315638%29.jpg",
+  "bytes": 718905,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Smooth muscle",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Connective Tissue Hyaline Cartilage (26989336187).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Connective_Tissue_Hyaline_Cartilage_%2826989336187%29.jpg",
+  "bytes": 1018042,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Cartilage",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Connective Tissue Compact Bone (41068142774).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Connective_Tissue_Compact_Bone_%2841068142774%29.jpg",
+  "bytes": 4898906,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Bone",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Nervous Tissue Spinal Cord Motor Neuron (41850850692).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nervous_Tissue_Spinal_Cord_Motor_Neuron_%2841850850692%29.jpg",
+  "bytes": 711234,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Nerve cell",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Connective Tissue Adipose (41066513704).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Connective_Tissue_Adipose_%2841066513704%29.jpg",
+  "bytes": 2564691,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Optional: fat (adipose) tissue",
+  "lesson": "Animal tissues",
+  "pilot": false
+ },
+ {
+  "file": "File:Kürbis (Cucurbita maxima) Haarwurzeln--Josef Schlaghecken.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/K%C3%BCrbis_%28Cucurbita_maxima%29_Haarwurzeln--Josef_Schlaghecken.jpg",
+  "bytes": 3366298,
+  "licence": "CC BY-SA 4.0",
+  "author": "Schlaghecken Josef",
+  "need": "Root hairs",
+  "lesson": "Root",
+  "pilot": false
+ },
+ {
+  "file": "File:Young Herbaceous Dicot Root Ranunculus (34745654101).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Young_Herbaceous_Dicot_Root_Ranunculus_%2834745654101%29.jpg",
+  "bytes": 4460247,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Root cross-section",
+  "lesson": "Root",
+  "pilot": false
+ },
+ {
+  "file": "File:Typical Dicot Root Stele in Young Ranunculus (36006230295).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Typical_Dicot_Root_Stele_in_Young_Ranunculus_%2836006230295%29.jpg",
+  "bytes": 5732671,
+  "licence": "CC0",
+  "author": "not stated",
+  "need": "Xylem and phloem at the root centre",
+  "lesson": "Root",
+  "pilot": false
+ },
+ {
+  "file": "File:Root caps.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Root_caps.jpg",
+  "bytes": 1944429,
+  "licence": "CC BY-SA 4.0",
+  "author": "KATHERINE WAGNER-REISS",
+  "need": "Root tips, whole specimen",
+  "lesson": "Root",
+  "pilot": false
+ },
+ {
+  "file": "File:Fibrous root.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Fibrous_root.jpg",
+  "bytes": 2787510,
+  "licence": "CC BY-SA 4.0",
+  "author": "NishitKumar.98",
+  "need": "Whole root system",
+  "lesson": "Root",
+  "pilot": false
+ },
+ {
+  "file": "File:Батат.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%D0%91%D0%B0%D1%82%D0%B0%D1%82.jpg",
+  "bytes": 2175319,
+  "licence": "CC BY 4.0",
+  "author": "ZakharLinnik",
+  "need": "New plants from roots (sweet potato)",
+  "lesson": "Root",
+  "pilot": false
+ },
+ {
+  "file": "File:Herbaceous Dicot Stem Young Helianthus (34731656652).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Herbaceous_Dicot_Stem_Young_Helianthus_%2834731656652%29.jpg",
+  "bytes": 4997408,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Young dicot stem, whole cross-section (ring of bundles)",
+  "lesson": "Stem",
+  "pilot": false
+ },
+ {
+  "file": "File:Herbaceous Dicot Stem Tangential Section Xylem Elements in Cucurbita (35207519270).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Herbaceous_Dicot_Stem_Tangential_Section_Xylem_Elements_in_Cucurbita_%2835207519270%29.jpg",
+  "bytes": 1098782,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Xylem vessels along the stem",
+  "lesson": "Stem",
+  "pilot": false
+ },
+ {
+  "file": "File:Helical Protoxylem of Celery.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Helical_Protoxylem_of_Celery.png",
+  "bytes": 9334667,
+  "licence": "CC BY 4.0",
+  "author": "Tmatheus",
+  "need": "Dye shows the water path (celery)",
+  "lesson": "Stem",
+  "pilot": false
+ },
+ {
+  "file": "File:Spiral tendril of Passiflora caerulea.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Spiral_tendril_of_Passiflora_caerulea.jpg",
+  "bytes": 640508,
+  "licence": "CC BY-SA 4.0",
+  "author": "Franz van Duns",
+  "need": "Tendril coiled",
+  "lesson": "Stem",
+  "pilot": false
+ },
+ {
+  "file": "File:Phototropism - geograph.org.uk - 6830805.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Phototropism_-_geograph.org.uk_-_6830805.jpg",
+  "bytes": 7339779,
+  "licence": "CC BY-SA 2.0",
+  "author": "Bob Harvey",
+  "need": "Shoot bending to light (phototropism)",
+  "lesson": "Stem",
+  "pilot": false
+ },
+ {
+  "file": "File:Potato with sprouts.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Potato_with_sprouts.jpg",
+  "bytes": 3116530,
+  "licence": "Public domain",
+  "author": "ZooFari",
+  "need": "Potato with sprouting buds",
+  "lesson": "Stem",
+  "pilot": false
+ },
+ {
+  "file": "File:Hibiscus rosa-sinensis displaying unique flower parts.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hibiscus_rosa-sinensis_displaying_unique_flower_parts.jpg",
+  "bytes": 1251220,
+  "licence": "CC BY-SA 4.0",
+  "author": "Natarajanganesan",
+  "need": "Whole bisexual flower with its parts (hibiscus)",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Nicotiana rustica sl81.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Nicotiana_rustica_sl81.jpg",
+  "bytes": 1241152,
+  "licence": "CC BY-SA 4.0",
+  "author": "Stefan.lefnaer",
+  "need": "Flower cut lengthwise: ovary and ovules",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Ovary (botany) (255 30) Tulip; cross-section.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ovary_%28botany%29_%28255_30%29_Tulip%3B_cross-section.jpg",
+  "bytes": 2125206,
+  "licence": "CC BY-SA 3.0",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "need": "Ovary cross-section with ovule",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Pollen grains (251 20) Pollen grains of common hazel (Corylus avellana); total preparation.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Pollen_grains_%28251_20%29_Pollen_grains_of_common_hazel_%28Corylus_avellana%29%3B_total_preparation.jpg",
+  "bytes": 1698065,
+  "licence": "CC BY-SA 3.0",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "need": "Pollen grains",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Germination of pollen (255 27) Total preparation (pollen tube visible).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Germination_of_pollen_%28255_27%29_Total_preparation_%28pollen_tube_visible%29.jpg",
+  "bytes": 1568515,
+  "licence": "CC BY-SA 3.0",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "need": "Pollen tube",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Pollen covered Honeybee on Sunflower.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Pollen_covered_Honeybee_on_Sunflower.jpg",
+  "bytes": 2251715,
+  "licence": "CC BY-SA 4.0",
+  "author": "IdahoSpudNut",
+  "need": "Insect pollination",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Zea mays stamens (1).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Zea_mays_stamens_%281%29.jpg",
+  "bytes": 1322900,
+  "licence": "CC BY-SA 3.0",
+  "author": "Rasbak",
+  "need": "Wind pollination",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Starr-170224-0003-Carica papaya-male flowers-Hawea Pl Olinda-Maui (33340656996).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Starr-170224-0003-Carica_papaya-male_flowers-Hawea_Pl_Olinda-Maui_%2833340656996%29.jpg",
+  "bytes": 4884609,
+  "licence": "CC BY 3.0 us",
+  "author": "Forest and Kim Starr",
+  "need": "Unisexual flower: male (papaya)",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Papaya Carica papaya female flowers by Dr. Raju Kasambe DSCN9640 (3).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Papaya_Carica_papaya_female_flowers_by_Dr._Raju_Kasambe_DSCN9640_%283%29.jpg",
+  "bytes": 6175179,
+  "licence": "CC BY-SA 4.0",
+  "author": "Dr. Raju Kasambe",
+  "need": "Unisexual flower: female (papaya)",
+  "lesson": "Flower",
+  "pilot": false
+ },
+ {
+  "file": "File:Peanut plumule and radicle.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Peanut_plumule_and_radicle.jpg",
+  "bytes": 5022597,
+  "licence": "CC BY-SA 4.0",
+  "author": "Ivar Leidus",
+  "need": "Opened seed with embryo (radicle, plumule, cotyledon)",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Vicia.faba.seed.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Vicia.faba.seed.jpg",
+  "bytes": 459955,
+  "licence": "CC BY-SA 4.0",
+  "author": "Sarefo",
+  "need": "Whole seed and seed coat (broad bean)",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Navy Bean Seed to Seedling Germination.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Navy_Bean_Seed_to_Seedling_Germination.jpg",
+  "bytes": 666288,
+  "licence": "CC BY-SA 4.0",
+  "author": "B. Domangue",
+  "need": "Germination stages, seed to seedling",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Sprouted chickpea.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sprouted_chickpea.jpg",
+  "bytes": 2189968,
+  "licence": "CC BY-SA 3.0",
+  "author": "Navaneeth Krishnan S",
+  "need": "Germinating gram: radicle emerging",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Green pea pod opened.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Green_pea_pod_opened.jpg",
+  "bytes": 854980,
+  "licence": "CC BY-SA 3.0",
+  "author": "Sokolikmawwer0",
+  "need": "Fruit with seeds (ovary and ovules after fertilisation)",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Dandelion in the wind.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dandelion_in_the_wind.jpg",
+  "bytes": 2859924,
+  "licence": "CC BY-SA 4.0",
+  "author": "Buba NS",
+  "need": "Dispersal by wind",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Dornbirn-Dog and burdocks-02ASD.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Dornbirn-Dog_and_burdocks-02ASD.jpg",
+  "bytes": 1213164,
+  "licence": "CC BY-SA 4.0",
+  "author": "Asurnipal",
+  "need": "Dispersal by animals",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Coconut germinating on Black Sand Beach, Island of Hawaii.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Coconut_germinating_on_Black_Sand_Beach%2C_Island_of_Hawaii.JPG",
+  "bytes": 1726568,
+  "licence": "Public domain",
+  "author": "Wmpearl",
+  "need": "Dispersal by water",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:Capsella bursa-pastoris - seed - dark field microscopic photo.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Capsella_bursa-pastoris_-_seed_-_dark_field_microscopic_photo.jpg",
+  "bytes": 3316599,
+  "licence": "CC BY 4.0",
+  "author": "Sylwiaxak",
+  "need": "Seed under the microscope",
+  "lesson": "Seed",
+  "pilot": false
+ },
+ {
+  "file": "File:RBCs, Platelets,WBC in PBS.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/RBCs%2C_Platelets%2CWBC_in_PBS.jpg",
+  "bytes": 2138445,
+  "licence": "CC BY-SA 4.0",
+  "author": "Ajay Kumar Chaurasiya",
+  "need": "White cell and platelets, high power",
+  "lesson": "Blood",
+  "pilot": false
+ },
+ {
+  "file": "File:SEM blood cells.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/SEM_blood_cells.jpg",
+  "bytes": 1398351,
+  "licence": "Public domain",
+  "author": "Bruce Wetzel (photographer). Harry Schaefer (photographer)",
+  "need": "Cells in 3D: red cells, white cells, platelets",
+  "lesson": "Blood",
+  "pilot": false
+ },
+ {
+  "file": "File:Red Blood Cells In Clot.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Red_Blood_Cells_In_Clot.png",
+  "bytes": 948090,
+  "licence": "CC BY-SA 4.0",
+  "author": "Fuzis",
+  "need": "Clot: red cells caught in fibrin",
+  "lesson": "Blood",
+  "pilot": false
+ },
+ {
+  "file": "File:Plasma bag, 9 April 2024.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Plasma_bag%2C_9_April_2024.jpg",
+  "bytes": 755470,
+  "licence": "CC0",
+  "author": "Andykatib",
+  "need": "Plasma",
+  "lesson": "Blood",
+  "pilot": false
+ },
+ {
+  "file": "File:Nervous Tissue Spinal Cord Motor Neuron (41850849912).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Nervous_Tissue_Spinal_Cord_Motor_Neuron_%2841850849912%29.jpg",
+  "bytes": 3499880,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Several neurons, low power",
+  "lesson": "Neuron and reflex",
+  "pilot": false
+ },
+ {
+  "file": "File:Pyramidal hippocampal neuron 40x.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pyramidal_hippocampal_neuron_40x.jpg",
+  "bytes": 269500,
+  "licence": "CC BY-SA 2.5",
+  "author": "MethoxyRoxy",
+  "need": "Branched neuron (dendrites)",
+  "lesson": "Neuron and reflex",
+  "pilot": false
+ },
+ {
+  "file": "File:Nervous Tissue Nerve Bundle (40121801720).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nervous_Tissue_Nerve_Bundle_%2840121801720%29.jpg",
+  "bytes": 3091235,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Nerve, long section (bundle of long fibres)",
+  "lesson": "Neuron and reflex",
+  "pilot": false
+ },
+ {
+  "file": "File:Nervous Tissue Nerve Bundle (40106759090).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Nervous_Tissue_Nerve_Bundle_%2840106759090%29.jpg",
+  "bytes": 1667441,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Nerve, cross-section",
+  "lesson": "Neuron and reflex",
+  "pilot": false
+ },
+ {
+  "file": "File:Mimosa pudica open.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mimosa_pudica_open.JPG",
+  "bytes": 1254671,
+  "licence": "CC BY-SA 3.0",
+  "author": "Bluemoose",
+  "need": "Touch-me-not, leaves open",
+  "lesson": "Neuron and reflex",
+  "pilot": false
+ },
+ {
+  "file": "File:Touch-me-Not (লজ্জাবতী).JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Touch-me-Not_%28%E0%A6%B2%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A7%80%29.JPG",
+  "bytes": 2166416,
+  "licence": "CC BY-SA 4.0",
+  "author": "Soubhik",
+  "need": "Touch-me-not, leaves folded",
+  "lesson": "Neuron and reflex",
+  "pilot": false
+ },
+ {
+  "file": "File:Normal lung (5414785258).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Normal_lung_%285414785258%29.jpg",
+  "bytes": 1524735,
+  "licence": "CC BY-SA 2.0",
+  "author": "Yale Rosen from USA",
+  "need": "Alveoli (air sacs)",
+  "lesson": "Lungs",
+  "pilot": false
+ },
+ {
+  "file": "File:Trachea (mammal) histology cross-section low mag.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Trachea_%28mammal%29_histology_cross-section_low_mag.png",
+  "bytes": 1295352,
+  "licence": "CC BY-SA 4.0",
+  "author": "Magscope",
+  "need": "Windpipe cross-section with cartilage ring",
+  "lesson": "Lungs",
+  "pilot": false
+ },
+ {
+  "file": "File:Epithelial Tissues Pseudostratified Columnar Epithelium (41783111911).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_%2841783111911%29.jpg",
+  "bytes": 963320,
+  "licence": "CC0",
+  "author": "Berkshire Community College Bioscience Image Library",
+  "need": "Lining of the windpipe (cilia and mucus trap dust)",
+  "lesson": "Lungs",
+  "pilot": false
+ },
+ {
+  "file": "File:Bronchiolar epithelium 4 - SEM.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bronchiolar_epithelium_4_-_SEM.jpg",
+  "bytes": 443777,
+  "licence": "Public domain",
+  "author": "Louisa Howard",
+  "need": "Cilia surface (electron micrograph)",
+  "lesson": "Lungs",
+  "pilot": false
+ },
+ {
+  "file": "File:Normal posteroanterior (PA) chest radiograph (X-ray).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Normal_posteroanterior_%28PA%29_chest_radiograph_%28X-ray%29.jpg",
+  "bytes": 906335,
+  "licence": "CC0",
+  "author": "Mikael Häggström",
+  "need": "Chest X-ray: lungs, ribs, diaphragm",
+  "lesson": "Lungs",
+  "pilot": false
+ },
+ {
+  "file": "File:Histopathology of smoker's macrophages with anthracotic stippling.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Histopathology_of_smoker%27s_macrophages_with_anthracotic_stippling.jpg",
+  "bytes": 179613,
+  "licence": "CC0",
+  "author": "Mikael Häggström , M.D.",
+  "need": "Smoking and the lung (microscope)",
+  "lesson": "Lungs",
+  "pilot": false
+ },
+ {
+  "file": "File:Cross-section histology of small intestinal villi of the terminal ileum.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Cross-section_histology_of_small_intestinal_villi_of_the_terminal_ileum.jpg",
+  "bytes": 1472914,
+  "licence": "CC0",
+  "author": "Mikael Häggström , M.D.",
+  "need": "Villi of the small intestine",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:Epithelial Tissues Brush Border in Simple Columnar Epithelium (27854453998).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Epithelial_Tissues_Brush_Border_in_Simple_Columnar_Epithelium_%2827854453998%29.jpg",
+  "bytes": 4925982,
+  "licence": "CC0",
+  "author": "Berkshire Community College Bioscience Image Library",
+  "need": "Gut lining cells, close up",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:WVSOM Submandibular Gland.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/WVSOM_Submandibular_Gland.JPG",
+  "bytes": 2647942,
+  "licence": "CC BY 3.0",
+  "author": "Wbensmith",
+  "need": "Salivary gland",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:Liver reticulin.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Liver_reticulin.jpg",
+  "bytes": 6182370,
+  "licence": "CC BY-SA 3.0",
+  "author": "Nephron",
+  "need": "Liver tissue (makes bile)",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:Amoeba proteus locomotive form.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Amoeba_proteus_locomotive_form.jpg",
+  "bytes": 2131142,
+  "licence": "CC BY-SA 4.0",
+  "author": "SmallRex",
+  "need": "Amoeba taking in food",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:Adult human teeth.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Adult_human_teeth.jpg",
+  "bytes": 10891742,
+  "licence": "CC BY-SA 4.0",
+  "author": "Genusfotografen (Tomas Gunnarsson) / Wikimedia",
+  "need": "Human teeth (mechanical digestion)",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:Cow click by Kartiksinghthakur.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Cow_click_by_Kartiksinghthakur.jpg",
+  "bytes": 5370977,
+  "licence": "CC BY-SA 4.0",
+  "author": "Kartiksinghthakur",
+  "need": "Cow chewing the cud (rumination)",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:Gizzard of Chicken.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Gizzard_of_Chicken.JPG",
+  "bytes": 2495011,
+  "licence": "CC BY-SA 3.0",
+  "author": "Bjferstern",
+  "need": "Bird gizzard",
+  "lesson": "Digestion",
+  "pilot": false
+ },
+ {
+  "file": "File:Kidney of lamb 7.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Kidney_of_lamb_7.jpg",
+  "bytes": 6852464,
+  "licence": "CC BY 4.0",
+  "author": "Jurfeld",
+  "need": "Kidney cut open",
+  "lesson": "Kidney",
+  "pilot": false
+ },
+ {
+  "file": "File:Kidney of lamb 2.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Kidney_of_lamb_2.jpg",
+  "bytes": 5448153,
+  "licence": "CC BY 4.0",
+  "author": "Jurfeld",
+  "need": "Whole kidney, outside view (shape)",
+  "lesson": "Kidney",
+  "pilot": false
+ },
+ {
+  "file": "File:Epithelial Tissues Simple Cuboidal Epithelium (41681552782).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Epithelial_Tissues_Simple_Cuboidal_Epithelium_%2841681552782%29.jpg",
+  "bytes": 923717,
+  "licence": "CC0",
+  "author": "Berkshire Community College Bioscience Image Library",
+  "need": "Kidney tubules",
+  "lesson": "Kidney",
+  "pilot": false
+ },
+ {
+  "file": "File:Macula densa im Glomerulum einer Schweineniere.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Macula_densa_im_Glomerulum_einer_Schweineniere.jpg",
+  "bytes": 347615,
+  "licence": "CC BY-SA 4.0",
+  "author": "M-J-G",
+  "need": "Filter unit: capillary bunch in its cup (glomerulus, Bowman's capsule)",
+  "lesson": "Kidney",
+  "pilot": false
+ },
+ {
+  "file": "File:Коррозионный препарат почки у кошки.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D0%9A%D0%BE%D1%80%D1%80%D0%BE%D0%B7%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82_%D0%BF%D0%BE%D1%87%D0%BA%D0%B8_%D1%83_%D0%BA%D0%BE%D1%88%D0%BA%D0%B8.jpg",
+  "bytes": 4443860,
+  "licence": "CC BY-SA 4.0",
+  "author": "Андрюша Романов",
+  "need": "Blood vessels of a kidney (cast)",
+  "lesson": "Kidney",
+  "pilot": false
+ },
+ {
+  "file": "File:Right kidney seen on abdominal ultrasound.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Right_kidney_seen_on_abdominal_ultrasound.jpg",
+  "bytes": 331042,
+  "licence": "CC BY-SA 4.0",
+  "author": "Ptrump16",
+  "need": "Kidney seen inside the body (ultrasound)",
+  "lesson": "Kidney",
+  "pilot": false
+ },
+ {
+  "file": "File:Dialog-dialysis-machine-b-braun.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Dialog-dialysis-machine-b-braun.jpg",
+  "bytes": 1396649,
+  "licence": "CC BY-SA 4.0",
+  "author": "Jonas@sodratornet.se",
+  "need": "Dialysis machine",
+  "lesson": "Kidney",
+  "pilot": false
+ },
+ {
+  "file": "File:Nervous Tissue Spinal Cord Motor Neuron (41850850452).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nervous_Tissue_Spinal_Cord_Motor_Neuron_%2841850850452%29.jpg",
+  "bytes": 912210,
+  "licence": "CC0",
+  "author": "Berkshire Community College Bioscience Image Library",
+  "need": "Nerve cell (motor neuron)",
+  "lesson": "Brain",
+  "pilot": false
+ },
+ {
+  "file": "File:Cerebellum Cross Section Purkinje Cells (27187967707).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Cerebellum_Cross_Section_Purkinje_Cells_%2827187967707%29.jpg",
+  "bytes": 1453370,
+  "licence": "CC0",
+  "author": "Berkshire Community College Bioscience Image Library",
+  "need": "Cerebellum tissue",
+  "lesson": "Brain",
+  "pilot": false
+ },
+ {
+  "file": "File:Human Brain Sagittal Section.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Human_Brain_Sagittal_Section.JPG",
+  "bytes": 236391,
+  "licence": "CC BY-SA 3.0",
+  "author": "Shannan Muskopf",
+  "need": "Brain cut down the middle (fore-, mid- and hind-brain)",
+  "lesson": "Brain",
+  "pilot": false
+ },
+ {
+  "file": "File:Sheep brain 2.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Sheep_brain_2.jpg",
+  "bytes": 1166068,
+  "licence": "CC0",
+  "author": "Manimaran96",
+  "need": "Whole real brain (sheep)",
+  "lesson": "Brain",
+  "pilot": false
+ },
+ {
+  "file": "File:Comparaison cerveau.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Comparaison_cerveau.jpg",
+  "bytes": 89730,
+  "licence": "CC BY-SA 3.0",
+  "author": "Escaladix",
+  "need": "Brains of different mammals",
+  "lesson": "Brain",
+  "pilot": false
+ },
+ {
+  "file": "File:MRI.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/MRI.png",
+  "bytes": 7096057,
+  "licence": "CC BY-SA 4.0",
+  "author": "Daniel Schwen",
+  "need": "Brain inside the head (MRI, bony protection)",
+  "lesson": "Brain",
+  "pilot": false
+ },
+ {
+  "file": "File:Large Encapsulated Islets of Langerhans in Human Pancreas (47673151642).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Large_Encapsulated_Islets_of_Langerhans_in_Human_Pancreas_%2847673151642%29.jpg",
+  "bytes": 7537875,
+  "licence": "CC0",
+  "author": "Berkshire Community College Bioscience Image Library",
+  "need": "Pancreas: islets that make insulin",
+  "lesson": "Hormones",
+  "pilot": false
+ },
+ {
+  "file": "File:Scalloped Colloid in Follicles of the Human Thyroid Gland (47435785862).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Scalloped_Colloid_in_Follicles_of_the_Human_Thyroid_Gland_%2847435785862%29.jpg",
+  "bytes": 6085407,
+  "licence": "CC0",
+  "author": "Berkshire Community College Bioscience Image Library",
+  "need": "Thyroid follicles",
+  "lesson": "Hormones",
+  "pilot": false
+ },
+ {
+  "file": "File:Adrenal gland (cortex).JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Adrenal_gland_%28cortex%29.JPG",
+  "bytes": 2914051,
+  "licence": "Public domain",
+  "author": "Jpogi at English Wikipedia",
+  "need": "Adrenal gland tissue",
+  "lesson": "Hormones",
+  "pilot": false
+ },
+ {
+  "file": "File:Histology of pars distalis of the anterior pituitary with chromophobes, basophils, and acidophils.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Histology_of_pars_distalis_of_the_anterior_pituitary_with_chromophobes%2C_basophils%2C_and_acidophils.jpg",
+  "bytes": 448067,
+  "licence": "CC0",
+  "author": "Mikael Häggström , M.D.",
+  "need": "Pituitary gland (growth hormone)",
+  "lesson": "Hormones",
+  "pilot": false
+ },
+ {
+  "file": "File:Coles Smartbuy Salt.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Coles_Smartbuy_Salt.jpg",
+  "bytes": 875157,
+  "licence": "CC BY-SA 3.0",
+  "author": "Printpost",
+  "need": "Iodised salt",
+  "lesson": "Hormones",
+  "pilot": false
+ },
+ {
+  "file": "File:(20250417) Blood glucose meter 09.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/%2820250417%29_Blood_glucose_meter_09.jpg",
+  "bytes": 2691846,
+  "licence": "CC BY-SA 4.0",
+  "author": "Roy Zuo",
+  "need": "Blood sugar meter",
+  "lesson": "Hormones",
+  "pilot": false
+ },
+ {
+  "file": "File:Insulin analog 100 IU-1ml pen white background.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Insulin_analog_100_IU-1ml_pen_white_background.jpg",
+  "bytes": 924884,
+  "licence": "CC BY 4.0",
+  "author": "Wesalius",
+  "need": "Insulin pen",
+  "lesson": "Hormones",
+  "pilot": false
+ },
+ {
+  "file": "File:Retina -- intermed mag.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Retina_--_intermed_mag.jpg",
+  "bytes": 5453137,
+  "licence": "CC BY-SA 3.0",
+  "author": "Librepath",
+  "need": "Retina section",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Optic nerve head and retina -- low mag.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Optic_nerve_head_and_retina_--_low_mag.jpg",
+  "bytes": 5943558,
+  "licence": "CC BY-SA 3.0",
+  "author": "Librepath",
+  "need": "Optic nerve leaving the eye",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Limbo esclerocorneal (corneal limbus).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Limbo_esclerocorneal_%28corneal_limbus%29.jpg",
+  "bytes": 2787243,
+  "licence": "CC BY-SA 3.0",
+  "author": "Afrodriguezg",
+  "need": "Cornea (clear front) section",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Iris Macro, Eye close-up (11622304153).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Iris_Macro%2C_Eye_close-up_%2811622304153%29.jpg",
+  "bytes": 5406708,
+  "licence": "CC BY 2.0",
+  "author": "Matt Ming from Beijing, China",
+  "need": "Iris and pupil",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Mairead cropped.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Mairead_cropped.png",
+  "bytes": 811952,
+  "licence": "CC BY 2.0",
+  "author": "Paul Savage",
+  "need": "Cornea bulge from the side",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Cataract Before & After Cataract Surgery.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cataract_Before_%26_After_Cataract_Surgery.png",
+  "bytes": 1353794,
+  "licence": "CC BY-SA 4.0",
+  "author": "wpotthoff",
+  "need": "Cataract compared with after surgery",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Fundus photograph-normal retina EDA06.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Fundus_photograph-normal_retina_EDA06.JPG",
+  "bytes": 28992,
+  "licence": "Public domain",
+  "author": "not given in metadata (credit line: National Eye Institute, NIH)",
+  "need": "Retina seen through the pupil",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Cow eye dissection-1.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cow_eye_dissection-1.png",
+  "bytes": 2577183,
+  "licence": "CC BY-SA 4.0",
+  "author": "RWhitwam",
+  "need": "Real eye specimen (dissected cow eye)",
+  "lesson": "Eye",
+  "pilot": false
+ },
+ {
+  "file": "File:Front view of the human ear.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Front_view_of_the_human_ear.jpg",
+  "bytes": 3845099,
+  "licence": "CC BY-SA 4.0",
+  "author": "Jeremyida002",
+  "need": "Outer ear (pinna)",
+  "lesson": "Ear",
+  "pilot": false
+ },
+ {
+  "file": "File:Normal Left Tympanic Membrane.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Normal_Left_Tympanic_Membrane.jpg",
+  "bytes": 302320,
+  "licence": "CC BY-SA 4.0",
+  "author": "Michael Hawke MD",
+  "need": "Eardrum",
+  "lesson": "Ear",
+  "pilot": false
+ },
+ {
+  "file": "File:Slide1ghe.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Slide1ghe.JPG",
+  "bytes": 78772,
+  "licence": "CC BY-SA 3.0",
+  "author": "Anatomist90",
+  "need": "Three small bones (ossicles)",
+  "lesson": "Ear",
+  "pilot": false
+ },
+ {
+  "file": "File:1427 Cochlea Micrograph.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1427_Cochlea_Micrograph.jpg",
+  "bytes": 888655,
+  "licence": "CC BY 3.0",
+  "author": "OpenStax College",
+  "need": "Cochlea section",
+  "lesson": "Ear",
+  "pilot": false
+ },
+ {
+  "file": "File:The organ of Corti of the mouse.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/The_organ_of_Corti_of_the_mouse.png",
+  "bytes": 1907153,
+  "licence": "CC BY 4.0",
+  "author": "Taylor RR, Jagger DJ, Forge A",
+  "need": "Hearing receptor cells",
+  "lesson": "Ear",
+  "pilot": false
+ },
+ {
+  "file": "File:Apocrine et eccrine.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Apocrine_et_eccrine.jpg",
+  "bytes": 5737914,
+  "licence": "CC BY-SA 4.0",
+  "author": "Le-prof-histo",
+  "need": "Sweat gland section",
+  "lesson": "Skin",
+  "pilot": false
+ },
+ {
+  "file": "File:Insertion of sebaceous glands into hair shaft x10.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Insertion_of_sebaceous_glands_into_hair_shaft_x10.jpg",
+  "bytes": 1094822,
+  "licence": "Public domain",
+  "author": "Kilbad",
+  "need": "Oil gland and hair follicle",
+  "lesson": "Skin",
+  "pilot": false
+ },
+ {
+  "file": "File:WVSOM Meissner's corpuslce.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/WVSOM_Meissner%27s_corpuslce.JPG",
+  "bytes": 1554586,
+  "licence": "CC BY 3.0",
+  "author": "Wbensmith",
+  "need": "Touch receptor near the surface (Meissner), beyond the book",
+  "lesson": "Skin",
+  "pilot": false
+ },
+ {
+  "file": "File:WVSOM Pacinian Corpuscle.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/WVSOM_Pacinian_Corpuscle.JPG",
+  "bytes": 2543739,
+  "licence": "CC BY 3.0",
+  "author": "Wbensmith",
+  "need": "Deep pressure receptor (Pacinian), beyond the book",
+  "lesson": "Skin",
+  "pilot": false
+ },
+ {
+  "file": "File:Human skeleton, What makes a Mammal, Mammals Gallery, Natural History Museum, London.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Human_skeleton%2C_What_makes_a_Mammal%2C_Mammals_Gallery%2C_Natural_History_Museum%2C_London.JPG",
+  "bytes": 3713345,
+  "licence": "CC BY-SA 3.0",
+  "author": "John Cummings",
+  "need": "Whole skeleton",
+  "lesson": "Skeleton",
+  "pilot": false
+ },
+ {
+  "file": "File:Human skull.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Human_skull.jpg",
+  "bytes": 2991504,
+  "licence": "CC BY-SA 2.0",
+  "author": "Chris Dodds",
+  "need": "Skull (fixed joints, protects the brain)",
+  "lesson": "Skeleton",
+  "pilot": false
+ },
+ {
+  "file": "File:Connective Tissue Compact Bone (41068141944).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Connective_Tissue_Compact_Bone_%2841068141944%29.jpg",
+  "bytes": 5122059,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Compact bone section",
+  "lesson": "Skeleton",
+  "pilot": false
+ },
+ {
+  "file": "File:Connective Tissue Hyaline (26989336997).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Connective_Tissue_Hyaline_%2826989336997%29.jpg",
+  "bytes": 804257,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Cartilage section",
+  "lesson": "Skeleton",
+  "pilot": false
+ },
+ {
+  "file": "File:X-ray of a normal knee by lateral projection.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/X-ray_of_a_normal_knee_by_lateral_projection.jpg",
+  "bytes": 292935,
+  "licence": "CC0",
+  "author": "Mikael Häggström, M.D.",
+  "need": "Hinge joint X-ray (knee)",
+  "lesson": "Skeleton",
+  "pilot": false
+ },
+ {
+  "file": "File:Anteroposterior glenoid (Grashey view) X-ray of a normal shoulder.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Anteroposterior_glenoid_%28Grashey_view%29_X-ray_of_a_normal_shoulder.jpg",
+  "bytes": 641341,
+  "licence": "CC0",
+  "author": "Mikael Häggström, M.D.",
+  "need": "Ball-and-socket joint X-ray (shoulder)",
+  "lesson": "Skeleton",
+  "pilot": false
+ },
+ {
+  "file": "File:X-ray of normal hand by dorsoplantar projection.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+  "bytes": 505312,
+  "licence": "CC0",
+  "author": "Mikael Häggström, M.D.",
+  "need": "Many small bones and joints (hand X-ray)",
+  "lesson": "Skeleton",
+  "pilot": false
+ },
+ {
+  "file": "File:Muscle Tissue Cross Section Whole Skeletal Muscle (41915835902).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Muscle_Tissue_Cross_Section_Whole_Skeletal_Muscle_%2841915835902%29.jpg",
+  "bytes": 1233265,
+  "licence": "CC0",
+  "author": "BCC",
+  "need": "Striated (skeletal) muscle",
+  "lesson": "Muscles",
+  "pilot": false
+ },
+ {
+  "file": "File:BicepsFromSIte.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/BicepsFromSIte.jpg",
+  "bytes": 2962353,
+  "licence": "CC0",
+  "author": "Daniel64 from Pixabay",
+  "need": "Muscle at work (flexed upper arm)",
+  "lesson": "Muscles",
+  "pilot": false
+ },
+ {
+  "file": "File:Sperm stained.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sperm_stained.JPG",
+  "bytes": 1602820,
+  "licence": "CC BY-SA 4.0",
+  "author": "Bobjgalindo",
+  "need": "Sperm cells",
+  "lesson": "Reproductive system",
+  "pilot": false
+ },
+ {
+  "file": "File:Oocyte with Zona pellucida (27771482282).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Oocyte_with_Zona_pellucida_%2827771482282%29.jpg",
+  "bytes": 156582,
+  "licence": "CC BY-SA 2.0",
+  "author": "ZEISS Microscopy from Germany",
+  "need": "Ovum (single egg cell)",
+  "lesson": "Reproductive system",
+  "pilot": false
+ },
+ {
+  "file": "File:Ovum in Cumulus Oophorus, Human Ovary (6264021209).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Ovum_in_Cumulus_Oophorus%2C_Human_Ovary_%286264021209%29.jpg",
+  "bytes": 840692,
+  "licence": "CC BY 2.0",
+  "author": "Ed Uthman from Houston, TX, USA",
+  "need": "Ovary section with egg in a follicle",
+  "lesson": "Reproductive system",
+  "pilot": false
+ },
+ {
+  "file": "File:Seminiferous tubule and sperm.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Seminiferous_tubule_and_sperm.jpg",
+  "bytes": 2350705,
+  "licence": "CC BY-SA 3.0",
+  "author": "Nephron",
+  "need": "Testis section (where sperm are made)",
+  "lesson": "Reproductive system",
+  "pilot": false
+ },
+ {
+  "file": "File:Normal Fallopian tube, cross section (3884871084).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Normal_Fallopian_tube%2C_cross_section_%283884871084%29.jpg",
+  "bytes": 861673,
+  "licence": "CC BY 2.0",
+  "author": "Ed Uthman from Houston, TX, USA",
+  "need": "Fallopian tube section",
+  "lesson": "Reproductive system",
+  "pilot": false
+ },
+ {
+  "file": "File:Proliferative phase endometrium -- very low mag.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Proliferative_phase_endometrium_--_very_low_mag.jpg",
+  "bytes": 4642703,
+  "licence": "CC BY-SA 3.0",
+  "author": "Nephron",
+  "need": "Uterus lining section",
+  "lesson": "Reproductive system",
+  "pilot": false
+ }
+]

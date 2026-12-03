@@ -1,0 +1,22 @@
+{
+  "compare": [
+    ["cmp-striped", "skeletal", 560, 220, 720, 720],
+    ["cmp-smooth", "smooth", 620, 150, 720, 720],
+    ["cmp-heart", "cardiac", 420, 220, 720, 720],
+    ["cmp-flat", "squamous", 600, 180, 720, 720],
+    ["cmp-tall", "columnar", 480, 140, 800, 800],
+    ["cmp-cartilage", "cartilage", 700, 150, 720, 720],
+    ["cmp-bone", "bone", 660, 140, 800, 800]
+  ],
+  "identify": [
+    ["find-a", "smooth", 150, 60, 1000, 800],
+    ["find-b", "blood", 560, 140, 800, 640],
+    ["find-c", "squamous", 80, 300, 850, 680],
+    ["find-d", "neuron", 260, 50, 1250, 1000],
+    ["find-e", "skeletal", 900, 320, 700, 560],
+    ["find-f", "bone", 120, 40, 1250, 1000],
+    ["find-g", "columnar", 420, 240, 950, 760],
+    ["find-h", "cardiac", 880, 300, 900, 720],
+    ["find-i", "cartilage", 150, 100, 850, 680]
+  ]
+}

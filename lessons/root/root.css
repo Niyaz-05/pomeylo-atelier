@@ -1,0 +1,23 @@
+.screen[data-page='microscope'] .slides, .screen[data-page='photos'] .slides { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.water-stage { position: absolute; inset: 0; }
+.water-stage .stage3d { background: linear-gradient(#8fb9d6 0%, #b9d3dd 14%, #31251b 30%, #0c0907 100%); transition: filter 0.4s; }
+.water-stage[data-day='false'] .stage3d { background: linear-gradient(#0a1330 0%, #17264a 14%, #1a1411 30%, #070504 100%); }
+.water-stage[data-day='false'] canvas { filter: brightness(0.86) saturate(0.92); }
+.water-stage img.fallback { width: 100%; height: 100%; object-fit: cover; }
+.sky, .legend { position: absolute; background: rgb(10 18 12 / 0.9); border-radius: 10px; padding: 4px 12px; font-size: 0.875rem; pointer-events: none; }
+.sky { left: 8px; top: 8px; font-weight: 650; }
+.legend { right: 8px; bottom: 10px; list-style: none; display: flex; flex-direction: column; gap: 2px; }
+.legend li { display: flex; align-items: center; gap: 8px; }
+.legend i { display: block; width: 12px; height: 12px; border-radius: 50%; background: #2f9dff; }
+.legend i.grain { width: 9px; height: 9px; margin-inline: 1.5px; background: #ffc021; }
+.force { display: grid; grid-template-columns: 7em minmax(0, 1fr); align-items: center; gap: 8px; font-size: 0.875rem; }
+
+/* A phone: eight part names, or the water controls, need a little more room than the model. */
+@media (max-width: 600px) and (max-aspect-ratio: 1/1) {
+  .screen[data-page='inside'], .screen[data-page='water'] { grid-template-rows: minmax(0, 39fr) minmax(0, 61fr); }
+  .screen[data-page='water'] .meter { padding-block: 3px; }
+  .screen[data-page='water'] .meter p { line-height: 1.22; }
+}
+/* A phone held sideways: the key moves clear of the buttons. */
+@media (max-height: 520px) { .legend { flex-direction: row; gap: 12px; } }

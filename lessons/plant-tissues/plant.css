@@ -1,0 +1,7 @@
+/* Long tissue names need three picture buttons in a row, not four. */
+.screen[data-page='microscope'] .slides { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.switches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.switches button { font-size: 0.875rem; padding-inline: 4px; }
+@media (max-width: 600px) and (max-aspect-ratio: 1/1) { .switch-title { display: none; } }
+/* A phone: seven tissue names and their description need a little more room than the model. */
+@media (max-width: 600px) and (max-aspect-ratio: 1/1) { .screen[data-page='stem'] { grid-template-rows: minmax(0, 37fr) minmax(0, 63fr); } }

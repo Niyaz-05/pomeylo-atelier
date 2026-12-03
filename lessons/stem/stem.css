@@ -1,0 +1,27 @@
+/* Five microscope views sit better three to a row. */
+.screen[data-page='microscope'] .slides { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.journey { position: absolute; inset: 0; }
+.journey > .play { z-index: 2; }
+.switch { display: grid; grid-template-columns: 4.6em repeat(6, minmax(0, 1fr)); gap: 6px; align-items: center; font-size: 0.875rem; font-weight: 600; }
+.switch button { grid-column: span 2; font-size: 0.875rem; padding-inline: 4px; }
+.switch[aria-label='Time'] button { grid-column: span 3; }
+.switch button:disabled { border-style: dashed; background: transparent; color: var(--muted); font-weight: 500; }
+.dot { display: inline-block; width: 11px; height: 11px; margin-inline-end: 6px; border: 1.5px solid #fff; }
+.dot.water { border-radius: 50%; background: #4fb4ff; }
+.dot.food { background: #ffc21f; transform: rotate(45deg); }
+.mission .stops { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.mission .stops li { text-align: center; padding-inline: 4px; }
+.guesses, .lights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.lights { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.5fr); }
+.guesses button, .lights button { font-size: 0.875rem; padding-inline: 4px; line-height: 1.2; }
+.badge { position: absolute; left: 10px; top: 10px; background: rgb(10 18 12 / 0.9); border: 1px solid var(--line); border-radius: 10px; padding: 4px 12px; font-size: 0.875rem; pointer-events: none; }
+@media (max-width: 600px) and (max-aspect-ratio: 1/1) {
+  /* A phone: the names, the switches and their words need a little more room than the picture. */
+  .screen[data-page='paths'], .screen[data-page='dye'] { grid-template-rows: minmax(0, 47fr) minmax(0, 53fr); }
+  /* Eight names and a description. */
+  .screen[data-page='stem'] { grid-template-rows: minmax(0, 42fr) minmax(0, 58fr); }
+  .screen[data-page='jobs'] { grid-template-rows: minmax(0, 39fr) minmax(0, 61fr); }
+  .mission.goals ul { gap: 4px; }
+  .meter p { line-height: 1.25; }
+  .try { display: none; }
+}

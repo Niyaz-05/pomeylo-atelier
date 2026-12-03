@@ -1,0 +1,6 @@
+/* A phone: the heat controls need a little more room than the model. */
+@media (max-width: 600px) and (max-aspect-ratio: 1/1) {
+  .screen[data-page='heat'] { grid-template-rows: minmax(0, 42fr) minmax(0, 58fr); }
+  .screen[data-page='heat'] .about-model { display: none; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) { .screen[data-page='heat'] .story { display: none; } }
