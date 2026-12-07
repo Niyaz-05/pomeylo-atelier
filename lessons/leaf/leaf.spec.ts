@@ -291,12 +291,9 @@ test('quiz: eight questions, a review with links, and the score survives revisin
   await expect(page.getByText('Question 1 of 8')).toBeVisible();
 });
 
-test('picture credits open and list every source', async ({ page }) => {
-  await open(page, 'leaf');
-  await page.getByRole('button', { name: 'Picture credits' }).click();
-  await expect(page.getByRole('dialog').getByRole('listitem')).toHaveCount(12);
-  await page.getByRole('button', { name: 'Close' }).click();
-  await expect(page.getByRole('dialog')).toBeHidden();
+test('the sources page lists every credit', async ({ page }) => {
+  await page.goto('/credits.html');
+  await expect(page.getByRole('listitem')).toHaveCount(12);
 });
 
 test('without WebGL the leaf is shown as a photograph', async ({ page }) => {

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M40 140 C40 78 92 52 132 56 C185 60 214 96 210 142 C206 192 170 222 122 220 C72 218 40 192 40 140Z" fill="#fbeee4" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M50 140 C52 86 96 64 132 66 C178 70 202 102 199 142 C196 184 166 210 122 209 C80 208 50 186 50 140Z" fill="#3f73c8" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="236" y="52" width="58" height="178" fill="#3f73c8" stroke="none"/>
+<line x1="236" y1="52" x2="236" y2="230" stroke="#1a1a1a" stroke-width="2"/><line x1="294" y1="52" x2="294" y2="230" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M236 150 Q254 128 264 112" fill="none" stroke="#1a1a1a" stroke-width="3"/><path d="M294 150 Q276 128 266 112" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M265 214 L265 172" fill="none" stroke="#fff" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M265 100 L265 64" fill="none" stroke="#fff" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="205" y1="110" x2="222" y2="30" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="205" cy="110" r="2.2"/><text x="217" y="35" text-anchor="end"><tspan x="217" dy="0">Thin wall</tspan></text>
+<line x1="115" y1="150" x2="30" y2="255" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="115" cy="150" r="2.2"/><text x="35" y="260" text-anchor="start"><tspan x="35" dy="0">Wide space (lumen)</tspan></text>
+<line x1="292" y1="128" x2="300" y2="128" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="292" cy="128" r="2.2"/><text x="305" y="115" text-anchor="start"><tspan x="305" dy="0">Valve:</tspan><tspan x="305" dy="21">blood flows</tspan><tspan x="305" dy="21">one way</tspan></text>
+</svg>

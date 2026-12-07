@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useLesson } from '../context';
 import type { Label } from '../types';
+import { useGlide } from './glide';
 
 const PHONE = '(max-width: 600px) and (max-aspect-ratio: 1/1)';
 
@@ -29,6 +30,7 @@ export function Screen({ page, stage, caption, top, parts }: { page: string; sta
   const phone = usePhone();
   const [part, setPart] = useState(0);
   const shown = Math.min(part, parts.length - 1);
+  const glide = useGlide<HTMLDivElement>(shown);
   return (
     <div className="screen" data-page={page}>
       <div className="stage">
@@ -41,8 +43,9 @@ export function Screen({ page, stage, caption, top, parts }: { page: string; sta
         {phone ? (
           <>
             {parts.length > 1 && (
-              <div className="parts" role="group" aria-label="Show">
-                {parts.map((p, i) => <button key={p.name} type="button" data-part={p.name} aria-pressed={shown === i} onClick={() => setPart(i)}>{p.name}</button>)}
+              <div className="parts" role="group" aria-label="Show" ref={glide.box} {...glide.leave}>
+                {glide.pill}
+                {parts.map((p, i) => <button key={p.name} {...glide.item(i)} type="button" data-part={p.name} aria-pressed={shown === i} onClick={() => setPart(i)}>{p.name}</button>)}
               </div>
             )}
             {parts[shown]!.body}

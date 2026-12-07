@@ -16,12 +16,16 @@ export default defineConfig({
     react(),
     { name: 'lesson-meta', transformIndexHtml: (html) => html.replaceAll('%TITLE%', meta.title).replaceAll('%DESCRIPTION%', meta.description) },
   ],
-  resolve: { alias: { '@lesson': resolve(folder, 'lesson.tsx') } },
+  resolve: { alias: { '@lesson': resolve(folder, 'lesson.tsx'), '@content': resolve(folder, 'content.ts') } },
   publicDir: resolve(folder, 'public'),
   cacheDir: `node_modules/.vite-${lesson}`,
   server: { port, strictPort: true },
   preview: { port, strictPort: true },
-  build: { outDir: `dist/${lesson}`, chunkSizeWarningLimit: 1400 },
+  build: {
+    outDir: `dist/${lesson}`, chunkSizeWarningLimit: 1400,
+    // credits.html is a second, plain page beside the lesson.
+    rollupOptions: { input: { main: resolve(import.meta.dirname, 'index.html'), credits: resolve(import.meta.dirname, 'credits.html') } },
+  },
   test: {
     include: ['lessons/**/*.test.ts', 'tests/unit/**/*.test.ts'],
     environment: 'node',

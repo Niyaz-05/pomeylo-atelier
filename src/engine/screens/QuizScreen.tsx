@@ -1,10 +1,11 @@
-import { Screen } from '../ui/parts';
+import { Screen, usePhone } from '../ui/parts';
 import { useLesson } from '../context';
 import type { ScreenProps } from '../types';
 
 export function QuizScreen({ page }: ScreenProps) {
   const { lesson, quiz: { at, setAt, answers, setAnswers } } = useLesson();
   const QUIZ = lesson.quiz, PAGES = lesson.pages;
+  const phone = usePhone();
   const done = at >= QUIZ.length;
   const q = QUIZ[Math.min(at, QUIZ.length - 1)]!;
   const answer = answers[at];
@@ -39,6 +40,8 @@ export function QuizScreen({ page }: ScreenProps) {
             })}
           </ol>
           <button type="button" className="primary" onClick={() => { setAt(0); setAnswers([]); }}>Try again</button>
+          {phone && lesson.differences?.length ? <a className="next" href="#differences">Next: Differences →</a> : null}
+          <a className="sources" href="/credits.html" target="_blank" rel="noreferrer">Sources</a>
         </>
       ) : (
         <>

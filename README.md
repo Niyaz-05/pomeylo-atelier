@@ -46,4 +46,4 @@ The lessons have **not been reviewed by a biology teacher**. Each lesson's `NOTE
 
 ## Credits
 
-Photographs and 3D models come from other people, under their own licences (public domain, CC0, CC BY, CC BY-SA and others). Each lesson names the author, source and licence of its pictures in **Picture credits** on the page and in its `content.ts`. Those terms apply to anything you reuse. No licence has been chosen for the code, and the pomeylo name and logo are not for reuse.
+Photographs and 3D models come from other people, under their own licences (public domain, CC0, CC BY, CC BY-SA and others). Each lesson names the author, source and licence of its pictures on its `/credits.html` page (linked at the end of the quiz) and in its `content.ts`. Those terms apply to anything you reuse. No licence has been chosen for the code, and the pomeylo name and logo are not for reuse.

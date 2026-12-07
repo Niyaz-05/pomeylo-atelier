@@ -2,6 +2,7 @@
  * Words, labels and parts for the Cell lesson, in school language with the NCERT term in brackets.
  * Facts: docs/SYLLABUS.md (Class 8 ch 2, Class 9 ch 2). Items for a teacher: NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { CompareView, Credit, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 
@@ -153,4 +154,4 @@ export const CREDITS: Credit[] = [
   { id: 'ecoli', what: 'Escherichia coli, scanning electron microscope (resized)', by: 'CDC / Evangeline Sowers, Janice Carr', licence: 'Public domain', url: commons('Escherichia_coli_(SEM).jpg') },
 ];
 
-export const content: LessonContent = { name: 'The Cell', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Cell', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

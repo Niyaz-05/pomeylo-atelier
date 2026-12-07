@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<path d="M60 120 C40 120 40 150 70 196 L100 226 L130 196 C160 150 160 120 140 120Z" fill="#f4c9ae" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M76 134 C68 150 80 180 100 200 C120 180 132 150 124 134Z" fill="#d8473c"/><path d="M28 160 L48 160" fill="none" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M172 160 L152 160" fill="none" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="100" y="80" text-anchor="middle" font-size="18">Ventricle contracts</text><rect x="196" y="27" width="20" height="221" rx="10" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="200" y="92" width="12" height="156" fill="#8b8f96"/><line x1="216" y1="248" x2="228" y2="248" stroke="#1a1a1a"/><text x="234" y="253" font-size="16">0</text><line x1="216" y1="196" x2="228" y2="196" stroke="#1a1a1a"/><text x="234" y="201" font-size="16">40</text><line x1="216" y1="144" x2="228" y2="144" stroke="#1a1a1a"/><text x="234" y="149" font-size="16">80</text><line x1="216" y1="92" x2="228" y2="92" stroke="#1a1a1a"/><text x="234" y="97" font-size="16">120</text><line x1="216" y1="40" x2="228" y2="40" stroke="#1a1a1a"/><text x="234" y="45" font-size="16">160</text>
+<line x1="160" y1="92" x2="200" y2="92" stroke="#d8473c" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="290" y="98" font-size="22" font-weight="bold" fill="#d8473c">120</text><text x="290" y="118" font-size="16">mm of Hg</text></svg>

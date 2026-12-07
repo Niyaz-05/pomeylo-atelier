@@ -74,6 +74,26 @@ describe.each(Object.entries(lessons).map(([file, module]) => [file.split('/').a
     expect(new Set(content.quiz.map((q) => q.answer)).size).toBeGreaterThanOrEqual(3);
   });
 
+  it('has differences that are answered side by side, with a source and no guessed years', () => {
+    const all = content.differences ?? [];
+    unique(all.map((d) => d.id));
+    for (const d of all) {
+      expect(d.points.length, d.id).toBeGreaterThanOrEqual(3);
+      expect(d.points.length, d.id).toBeLessThanOrEqual(5);
+      unique(d.points.map((p) => p.what));
+      // Short enough that an upright phone shows them without scrolling.
+      expect(d.ask.length, d.id).toBeLessThanOrEqual(90);
+      d.heads.forEach((h) => expect(h.length, h).toBeLessThanOrEqual(24));
+      d.idea.forEach((i) => expect(i.length, i).toBeLessThanOrEqual(60));
+      d.points.forEach((p) => [p.a, p.b].forEach((text) => expect(text.length, text).toBeLessThanOrEqual(60)));
+      expect(d.remember.length, d.id).toBeGreaterThan(10);
+      expect(d.remember.length, d.id).toBeLessThanOrEqual(140);
+      expect(d.source.length, d.id).toBeGreaterThan(5);
+      d.asked?.forEach((a) => { expect(a.year).toBeGreaterThan(2000); expect(a.paper.length).toBeGreaterThan(3); });
+      d.sides?.forEach((side) => { exists(side.image); side.marks?.forEach((m) => inside(m.at, side.size, `${d.id}/${m.name}`)); });
+    }
+  });
+
   it('credits its sources with working-looking links', () => {
     expect(content.credits.length).toBeGreaterThan(0);
     unique(content.credits.map((c) => c.id));

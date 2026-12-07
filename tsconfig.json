@@ -25,6 +25,9 @@
     "paths": {
       "@lesson": [
         "./lessons/leaf/lesson.tsx"
+      ],
+      "@content": [
+        "./lessons/leaf/content.ts"
       ]
     }
   },

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<rect x="140" y="26" width="120" height="34" rx="17" fill="#f7efe8" stroke="#1a1a1a" stroke-width="1.5"/><path d="M154 43 q7 -12 14 0 q7 12 14 0 q7 -12 14 0 q7 12 14 0 q7 -12 14 0 q7 12 14 0" fill="none" stroke="#a24" stroke-width="1.5"/><text x="200" y="18" text-anchor="middle" font-weight="bold">Lungs</text>
+<rect x="140" y="222" width="120" height="34" rx="17" fill="#f7efe8" stroke="#1a1a1a" stroke-width="1.5"/><path d="M154 239 q7 -12 14 0 q7 12 14 0 q7 -12 14 0 q7 12 14 0 q7 -12 14 0 q7 12 14 0" fill="none" stroke="#a24" stroke-width="1.5"/><text x="200" y="274" text-anchor="middle" font-weight="bold">Body</text>
+<rect x="150" y="112" width="48" height="34" fill="#cfe0f5" stroke="#1a1a1a" stroke-width="2"/><rect x="202" y="112" width="48" height="34" fill="#f8d0c0" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="150" y="146" width="48" height="38" fill="#cfe0f5" stroke="#1a1a1a" stroke-width="2"/><rect x="202" y="146" width="48" height="38" fill="#f8d0c0" stroke="#1a1a1a" stroke-width="2"/>
+<text x="174" y="134" text-anchor="middle" font-size="16">RA</text><text x="226" y="134" text-anchor="middle" font-size="16">LA</text><text x="174" y="170" text-anchor="middle" font-size="16">RV</text><text x="226" y="170" text-anchor="middle" font-size="16">LV</text>
+<path d="M160 184 L160 196 L100 196 L100 43 L136 43" fill="none" stroke="#3f73c8" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M264 43 L300 43 L300 100 L226 100 L226 108" fill="none" stroke="#d8473c" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 184 L240 196 L340 196 L340 239 L264 239" fill="none" stroke="#d8473c" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M136 239 L60 239 L60 100 L174 100 L174 108" fill="none" stroke="#3f73c8" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="130" font-size="16">Right side:</text><text x="18" y="148" font-size="16">to lungs</text>
+<text x="310" y="130" font-size="16">Left side:</text><text x="310" y="148" font-size="16">to body</text>
+</svg>

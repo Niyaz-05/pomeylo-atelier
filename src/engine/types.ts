@@ -5,7 +5,7 @@
 import type { ComponentType } from 'react';
 import type { TissueLook } from './three/tissue';
 
-export type Icon = 'parts' | 'layers' | 'works' | 'microscope' | 'compare' | 'quiz';
+export type Icon = 'parts' | 'layers' | 'works' | 'microscope' | 'compare' | 'quiz' | 'differ';
 
 export interface PageInfo {
   /** Also the address: #id */
@@ -60,6 +60,24 @@ export interface Question {
   page: string;
 }
 
+/** One "differentiate between" question, answered side by side. */
+export interface Difference {
+  id: string;
+  /** The question as it is asked. */
+  ask: string;
+  heads: [string, string];
+  /** One line that gives the heart of each side. */
+  idea: [string, string];
+  /** Pictures of the two, only where they show the difference. */
+  sides?: [Side, Side];
+  points: { what: string; a: string; b: string; beyond?: boolean }[];
+  remember: string;
+  /** Board papers it was seen in. Left out for practice questions; never guessed. */
+  asked?: { year: number; paper: string; marks?: number }[];
+  /** The textbook chapter the points come from (for checking; not shown). */
+  source: string;
+}
+
 /** One part of a 3D organ model. */
 export interface ModelPart {
   id: string; name: string; text: string; beyond?: boolean;
@@ -91,6 +109,8 @@ export interface LessonContent {
   slides?: Slide[];
   compare?: CompareView[];
   quiz: Question[];
+  /** Gives the lesson a page after the quiz. */
+  differences?: Difference[];
   models?: Record<string, ModelData>;
 }
 

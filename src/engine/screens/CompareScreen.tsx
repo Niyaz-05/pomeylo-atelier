@@ -32,7 +32,7 @@ function WholeLeaf({ side, longest }: { side: Side; longest: number }) {
 }
 
 /** A slice cropped to the leaf itself, with its parts named on it. A small screen shows numbers and a list. */
-function Slice({ side }: { side: Side }) {
+export function Slice({ side }: { side: Side }) {
   const [box, area] = useSize<HTMLDivElement>();
   const [top, bottom] = side.crop ?? [0, side.size[1]];
   const [w] = side.size, h = bottom - top;

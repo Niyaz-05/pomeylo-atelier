@@ -85,6 +85,9 @@ test('the quiz runs to a review of all eight', async ({ page }) => {
   }
   await expect(page.getByRole('status')).toContainText('of 8');
   await expect(page.locator('.review li')).toHaveCount(8);
+  await expect(page.getByRole('link', { name: 'Sources' })).toHaveAttribute('href', '/credits.html');
+  await page.goto('/credits.html');
+  await expect(page.locator('li').first()).toBeVisible();
 });
 
 test('an upright phone never needs to scroll a panel', async ({ page }) => {
@@ -100,6 +103,16 @@ test('an upright phone never needs to scroll a panel', async ({ page }) => {
   for (const id of await pageIds(page)) {
     if (id === 'quiz') continue;
     await go(page, id);
+    if (id === 'differences') {
+      const questions = page.locator('.numbers button');
+      for (let q = 0; q < Math.max(1, await questions.count()); q++) {
+        if (await questions.count()) await questions.nth(q).click();
+        const tabs = page.locator('.parts button');
+        for (let i = 0; i < (await tabs.count()); i++) { await tabs.nth(i).click(); await settle(page); await check(`differences question ${q + 1} part ${i + 1}`); }
+        await page.screenshot({ path: `${shots}/differ-phone-${q + 1}.png` });
+      }
+      continue;
+    }
     const parts = page.locator('.parts button');
     for (let i = 0; i < Math.max(1, await parts.count()); i++) {
       if (await parts.count()) await parts.nth(i).click();

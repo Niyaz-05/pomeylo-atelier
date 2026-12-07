@@ -2,6 +2,7 @@
  * Words, labels and parts for the Heart lesson, in school language with the NCERT term in brackets.
  * Facts: docs/SYLLABUS.md (Class 10 Life Processes; Class 7 ch 9). Items for a teacher: NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { CompareView, Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
 
@@ -144,4 +145,4 @@ export const CREDITS: Credit[] = [
   { id: 'blood', what: 'Human blood smear, 400× (resized)', by: 'Berkshire Community College Bioscience Image Library', licence: 'CC0 1.0', url: commons('Connective_Tissue_Human_Blood_Leukocyte_Survey_(41854907371).jpg') },
 ];
 
-export const content: LessonContent = { name: 'The Heart', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Heart', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };
