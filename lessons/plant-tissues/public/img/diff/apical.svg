@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="170" width="400" height="130" fill="#f3e6d3"/><line x1="0" y1="170" x2="400" y2="170" stroke="#8a6a44" stroke-width="2"/>
+<path d="M146 170 L146 50 Q150 36 154 50 L154 170Z" fill="#cfe5bd" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M146 120 Q120.45668811624924 96.85827970937689 86 96 Q111.54331188375076 119.14172029062311 146 120Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M154 90 Q188.45668811624924 89.14172029062311 214 66 Q179.54331188375076 66.85827970937689 154 90Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M146 70 Q128.17746596764806 48.174389340372244 100 48 Q117.82253403235194 69.82561065962776 146 70Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M146 170 Q120 200 96 240 M154 170 Q180 200 204 236 M150 172 L150 266" fill="none" stroke="#8a6a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150" cy="46" r="11" fill="#e8574a" fill-opacity="0.35" stroke="#c0392b" stroke-width="2"/>
+<circle cx="150" cy="266" r="11" fill="#e8574a" fill-opacity="0.35" stroke="#c0392b" stroke-width="2"/>
+<path d="M150 32 L150 10" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 280 L150 298" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="160" y1="46" x2="230" y2="40" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="160" cy="46" r="2.2"/><text x="235" y="35.5" text-anchor="start"><tspan x="235" dy="0">Shoot apical</tspan><tspan x="235" dy="21">meristem</tspan></text>
+<line x1="160" y1="266" x2="230" y2="250" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="160" cy="266" r="2.2"/><text x="235" y="245.5" text-anchor="start"><tspan x="235" dy="0">Root apical</tspan><tspan x="235" dy="21">meristem</tspan></text>
+<text x="392" y="140" font-size="17" text-anchor="end" fill="#1a1a1a" font-weight="bold">Grows in length</text></svg>

@@ -14,6 +14,8 @@ const ICONS: Record<Icon, string> = {
   differ: 'M4 8h16M4 16h16M16 4 8 20',
 };
 
+/** Short names for the phone tab bar where the full word would not fit beside six others. */
+const SHORT: Record<string, string> = { Compare: 'Pairs' };
 const DIFFERENCES: PageInfo = { id: 'differences', label: 'Differences', short: 'Differ', icon: 'differ', title: 'Tell the difference', goal: 'Learn each difference in points.' };
 
 /** A lesson with "differentiate between" questions gets one more page, after the quiz. */
@@ -54,7 +56,7 @@ export function App({ lesson: own }: { lesson: Lesson }) {
           {lesson.pages.map((p, i) => (
             <a key={p.id} {...glide.item(i)} href={`#${p.id}`} aria-label={`${i + 1}. ${p.label}`} aria-current={page.id === p.id ? 'page' : undefined}>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICONS[p.icon]} /></svg>
-              <span className="full">{p.label}</span><span className="short" aria-hidden="true">{p.short ?? p.label}</span>
+              <span className="full">{p.label}</span><span className="short" aria-hidden="true">{p.short ?? SHORT[p.label] ?? p.label}</span>
             </a>
           ))}
         </nav>

@@ -3,6 +3,9 @@ import { describe, expect, it } from 'vitest';
 import { CHALLENGES, content, SLIDES, STEPS } from './content';
 import { amoeba, chromatids, counts, plasmodium, seen, STEP_COUNT, type Chromatid, type Kind } from './division';
 
+/** What students can read: the differences' book source is for teachers only and is never shown. */
+const shown = (c: typeof content) => ({ ...c, differences: c.differences?.map(({ source: _, ...d }) => d) });
+
 const KINDS: Kind[] = ['mitosis', 'meiosis', 'binary', 'multiple'];
 const chromosomes = (list: Chromatid[], keep: (c: Chromatid) => boolean) => list.filter(keep).map((c) => c.chromosome).sort();
 const file = (url: string) => `lessons/cell-division/public${url}`;
@@ -125,6 +128,6 @@ describe('what students read', () => {
     for (const l of SLIDES.flatMap((s) => s.labels)) if (/phase/.test(l.text)) expect(l.beyond, l.name).toBe(true);
   });
   it('never mentions a class or chapter number', () => {
-    expect(JSON.stringify([content, STEPS])).not.toMatch(/class \d|chapter/i);
+    expect(JSON.stringify([shown(content), STEPS])).not.toMatch(/class \d|chapter/i);
   });
 });

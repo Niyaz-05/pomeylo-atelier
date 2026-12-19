@@ -3,6 +3,7 @@
  * Facts: docs/SYLLABUS.md, section 20 (not confirmed from an official source). Items for a teacher: NOTES.md.
  */
 import type { Credit, LessonContent, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'block', label: 'Skin', icon: 'layers', title: 'A block of skin', goal: 'By the end you can name the two layers of skin and what lies in them.' },
@@ -152,4 +153,4 @@ export const CREDITS: Credit[] = [
   { id: 'pressure', what: 'WVSOM Pacinian corpuscle (resized)', by: 'Wbensmith', licence: 'CC BY 3.0', url: commons('WVSOM_Pacinian_Corpuscle.JPG') },
 ];
 
-export const content: LessonContent = { name: 'The Skin', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Skin', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

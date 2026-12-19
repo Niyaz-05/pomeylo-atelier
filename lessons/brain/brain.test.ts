@@ -115,7 +115,10 @@ describe('words', () => {
   it('tags names the book does not use', () => {
     expect(SLIDES[0]!.labels.find((l) => l.text.includes('Purkinje'))!.beyond).toBe(true);
     expect(BRAIN_VIEWS.flatMap((v) => v.parts).find((p) => p.id === 'pons')!.beyond).toBe(true);
-    expect(JSON.stringify([content, JOBS, VIEWS])).not.toMatch(/cerebrum|cerebrospinal|meninges|limbic/i);
+    expect(JSON.stringify([{ ...content, differences: undefined }, JOBS, VIEWS])).not.toMatch(/cerebrum|cerebrospinal|meninges|limbic/i);
+    // The Differences page may name the cerebrum (Fig. 6.3 labels it, and board papers ask it), always beside "fore-brain".
+    expect(JSON.stringify(content.differences)).not.toMatch(/cerebrospinal|meninges|limbic/i);
+    for (const d of content.differences!) if (/cerebrum/i.test(d.ask)) expect(d.ask).toMatch(/fore-brain/i);
   });
 });
 

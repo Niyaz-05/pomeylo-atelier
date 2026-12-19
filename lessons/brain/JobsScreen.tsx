@@ -40,7 +40,7 @@ export function JobsScreen({ page, webgl }: ScreenProps) {
             <div className="choices" style={{ display: 'grid', gridTemplateColumns: 'repeat(6, minmax(0, 1fr))', gap: 6 }}>
               {CHOICES.map((id, i) => (
                 <button key={id} type="button" data-choice={id} disabled={game.solved || game.wrong.includes(id)} onClick={() => tap(id)}
-                  style={{ gridColumn: `span ${i < 3 ? 2 : 3}`, padding: '4px 4px', fontSize: '0.875rem', lineHeight: 1.2, ...(game.solved && id === job.answer ? { background: '#254a1c', borderColor: 'var(--accent)' } : game.wrong.includes(id) ? { background: '#4d2119', borderColor: '#ff7a5c' } : {}) }}>
+                  style={{ gridColumn: `span ${i < 3 ? 2 : 3}`, padding: '4px 4px', fontSize: '0.875rem', lineHeight: 1.2, ...(game.solved && id === job.answer ? { background: '#e6f4ea', borderColor: 'var(--accent)', color: '#0d4f25' } : game.wrong.includes(id) ? { background: '#fdeae4', borderColor: '#d4532e', color: '#8a2a10' } : {}) }}>
                   {game.solved && id === job.answer ? '✓ ' : game.wrong.includes(id) ? '✗ ' : ''}{webgl ? `${i + 1}. ` : ''}{BUTTON[id]}
                 </button>
               ))}

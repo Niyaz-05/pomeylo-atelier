@@ -204,7 +204,7 @@ img.whole { position: absolute; top: 4px; left: 50%; transform: translateX(-50%)
 /* The page of differences: a white sheet with the question, the two things side by side, then the answer. */
 .screen[data-page='differences'] .stage button[aria-pressed='true'], .screen[data-page='differences'] .stage button[aria-checked='true'], .screen[data-page='differences'] .stage button.primary { background: #0a0a0a; border-color: #0a0a0a; color: #fff; }
 .screen[data-page='differences'] .stage { --panel: var(--card); --raised: var(--card); --line: rgb(10 10 10 / 0.11); --ink: #0a0a0a; --muted: #56575c; --warm: #b4430f; color: var(--ink); color-scheme: light; }
-.differ { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px; padding: 18px 22px; overflow: hidden; }
+.differ { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px; padding: 18px 22px; overflow-y: auto; scrollbar-width: thin; }
 .differ-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; flex: none; }
 .chip, .asked { font-family: var(--mono); font-size: 0.875rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; border: 1px solid var(--line); border-radius: 999px; padding: 2px 12px; color: var(--muted); white-space: nowrap; }
 .asked { align-self: flex-start; }
@@ -233,10 +233,10 @@ img.whole { position: absolute; top: 4px; left: 50%; transform: translateX(-50%)
 .versus h3 { font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; }
 .versus p { color: var(--muted); font-size: 0.95rem; line-height: 1.35; }
 .versus .vs { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--ink); color: var(--page); font-family: var(--mono); font-size: 0.875rem; font-weight: 500; text-transform: uppercase; box-shadow: 0 0 0 5px var(--card); }
-.answer { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.answer { flex: 1 0 auto; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
 .answer > .differences { flex: none; }
 /* The two diagrams head their columns; the vs badge sits on the line between them. */
-.answer .versus { flex: 1 1 0; min-height: 0; gap: 0; border-bottom: 1px solid var(--line); }
+.answer .versus { flex: 1 1 0; min-height: clamp(110px, 17vh, 150px); gap: 0; border-bottom: 1px solid var(--line); }
 .answer .versus .side { border: 0; border-radius: 0; background: #fff; }
 .answer .versus .side + .side { border-inline-start: 1px solid var(--line); }
 .answer .differences thead th small { display: block; margin-top: 1px; font-size: 0.875rem; font-weight: 400; color: var(--muted); }
@@ -283,7 +283,7 @@ img.whole { position: absolute; top: 4px; left: 50%; transform: translateX(-50%)
 }
 /* A phone: one part of the panel at a time, drawn compactly, so nothing needs scrolling. */
 @media (max-width: 600px) and (max-aspect-ratio: 1/1) {
-  .screen { grid-template-rows: minmax(0, 44fr) minmax(0, 56fr); gap: 6px; padding: 0 6px; }
+  .screen { grid-template-rows: minmax(0, 42fr) minmax(0, 58fr); gap: 4px; padding: 0 6px; }
   .stage { border-radius: 20px; }
   .screen[data-page='compare'] { grid-template-rows: minmax(0, 50fr) minmax(0, 50fr); }
   .screen[data-page='differences'] { grid-template-rows: minmax(0, 40fr) minmax(0, 60fr); }
@@ -292,6 +292,7 @@ img.whole { position: absolute; top: 4px; left: 50%; transform: translateX(-50%)
   .versus { gap: 40px; flex: 1 1 auto; min-height: 0; }
   .versus[data-pictures='true'] .side { display: flex; height: auto; }
   .versus[data-pictures='true'] .say { align-self: stretch; }
+  .versus[data-pictures='true'] .say p { display: none; }
   .versus .side { border-radius: 14px; }
   .versus .say { padding: 4px 8px 6px 12px; }
   .versus .side { position: relative; }
@@ -338,11 +339,11 @@ img.whole { position: absolute; top: 4px; left: 50%; transform: translateX(-50%)
   .pair figcaption { padding-block: 2px; }
 }
 @media (max-width: 520px) {
-  nav { margin: 6px 6px calc(env(safe-area-inset-bottom) + 6px); max-width: none; justify-content: space-between; }
-  nav a { flex: 1 1 0; min-width: 44px; min-height: 50px; padding: 0 2px; flex-direction: column; gap: 1px; font-size: 0.875rem; }
+  nav { margin: 4px 6px calc(env(safe-area-inset-bottom) + 4px); max-width: none; justify-content: space-between; }
+  nav a { flex: 1 1 0; min-width: 44px; min-height: 46px; padding: 0 2px; flex-direction: column; gap: 1px; font-size: 0.875rem; }
   nav .full { display: none; }
   nav .short { display: inline; }
-  header { gap: 10px; padding: calc(env(safe-area-inset-top) + 6px) 12px 6px; }
+  header { gap: 10px; padding: calc(env(safe-area-inset-top) + 4px) 12px 4px; }
   header img { block-size: 14px; }
   header h1 { font-size: 1rem; padding-inline-start: 10px; }
 }
@@ -356,7 +357,9 @@ img.whole { position: absolute; top: 4px; left: 50%; transform: translateX(-50%)
   nav a { min-height: 44px; padding: 0 12px; }
   .panel { padding: 0 2px 4px; gap: 8px; }
   .differ { padding: 12px 14px; gap: 10px; }
-  .differ h2 { font-size: 1.2rem; }
+  .differ h2 { font-size: 1.15rem; }
+  .answer { flex: none; }
+  .answer .versus { flex: none; height: 190px; }
 }
 @media (prefers-reduced-motion: reduce) { .photo-layer, .bar i, button, nav a { transition: none; } }
 .stage3d[data-look='paper'] { background: radial-gradient(ellipse at 50% 45%, #fbf2e6 0%, #efdfcc 55%, #cfb9a2 100%); }

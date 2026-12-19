@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<polygon points="170.0,30.0 223.7,61.0 223.7,123.0 170.0,154.0 116.3,123.0 116.3,61.0" fill="#f3d9d3" stroke="#1a1a1a" stroke-width="2.5"/>
+<path d="M150 80 c10 -26 40 -10 26 6 c-14 16 -40 4 -24 -12 c14 -14 36 6 20 22 c-14 14 -36 4 -28 -10 c6 -12 26 -10 26 8 c0 16 -24 22 -30 6" fill="none" stroke="#7b5aa6" stroke-width="2.4"/>
+<rect x="158" y="154" width="24" height="76" fill="#f3d9d3" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="158" y1="164" x2="182" y2="164" stroke="#1a1a1a" stroke-width="1.2"/><line x1="158" y1="174" x2="182" y2="174" stroke="#1a1a1a" stroke-width="1.2"/><line x1="158" y1="184" x2="182" y2="184" stroke="#1a1a1a" stroke-width="1.2"/><line x1="158" y1="194" x2="182" y2="194" stroke="#1a1a1a" stroke-width="1.2"/><line x1="158" y1="204" x2="182" y2="204" stroke="#1a1a1a" stroke-width="1.2"/><line x1="158" y1="214" x2="182" y2="214" stroke="#1a1a1a" stroke-width="1.2"/><line x1="158" y1="224" x2="182" y2="224" stroke="#1a1a1a" stroke-width="1.2"/>
+<rect x="140" y="230" width="60" height="9" fill="#1a1a1a"/>
+<path d="M144 239 L112 262 L120 290 M156 239 L140 270 L150 292 M184 239 L200 270 L190 292 M196 239 L228 262 L220 290" fill="none" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="220" y1="56" x2="262" y2="40" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="220" cy="56" r="2.2"/><text x="267" y="46" text-anchor="start"><tspan x="267" dy="0">Protein coat</tspan></text>
+<line x1="176" y1="98" x2="262" y2="112" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="176" cy="98" r="2.2"/><text x="267" y="107.5" text-anchor="start"><tspan x="267" dy="0">Genetic</tspan><tspan x="267" dy="21">material</tspan></text>
+<line x1="182" y1="196" x2="262" y2="196" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="182" cy="196" r="2.2"/><text x="267" y="202" text-anchor="start"><tspan x="267" dy="0">Tail</tspan></text>
+<text x="262" y="262" font-size="17" text-anchor="start" fill="#1a1a1a">Not a cell:</text><text x="262" y="282" font-size="17" text-anchor="start" fill="#1a1a1a">no cytoplasm</text></svg>

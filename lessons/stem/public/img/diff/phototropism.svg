@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M20 30 L300 30 L300 290 L20 290Z" fill="#f4f1ea" stroke="#1a1a1a" stroke-width="2"/><line x1="300" y1="30" x2="300" y2="290" stroke="#fff" stroke-width="5"/>
+<path d="M392 70 L330 70" fill="none" stroke="#e0a400" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M392 110 L330 110" fill="none" stroke="#e0a400" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M392 150 L330 150" fill="none" stroke="#e0a400" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><text x="392" y="196" font-size="19" text-anchor="end" fill="#1a1a1a" font-weight="bold">Light</text>
+<path d="M120 286 L120 220 L106 196 L106 168 L174 168 L174 196 L160 220 L160 286Z" fill="#eaf3fb" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="104" y1="168" x2="176" y2="168" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M140 166 C140 120 160 90 230 76" fill="none" stroke="#7bb661" stroke-width="5" stroke-linecap="round"/><path d="M230 76 Q247.84604989415155 79.53814968245462 260 66 Q242.15395010584845 62.46185031754538 230 76Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M230 76 L257 67" stroke="#3d7a2a" stroke-width="1"/><path d="M230 76 Q239.22847640284428 90.17163446050407 256 88 Q246.77152359715572 73.82836553949593 230 76Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M230 76 L253.4 86.8" stroke="#3d7a2a" stroke-width="1"/>
+<path d="M140 170 C140 210 128 240 112 262" fill="none" stroke="#8a6a44" stroke-width="3"/>
+<line x1="180" y1="92" x2="196" y2="130" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="180" cy="92" r="2.2"/><text x="201" y="125.5" text-anchor="start"><tspan x="201" dy="0">Shoot bends</tspan><tspan x="201" dy="21">towards light</tspan></text>
+<line x1="124" y1="252" x2="104" y2="270" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="124" cy="252" r="2.2"/><text x="99" y="265.5" text-anchor="end"><tspan x="99" dy="0">Root bends</tspan><tspan x="99" dy="21">away</tspan></text></svg>

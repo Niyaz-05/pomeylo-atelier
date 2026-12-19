@@ -2,6 +2,7 @@
  * Words, labels, photos and questions for the Brain lesson. Facts: docs/SYLLABUS.md, section "Brain".
  * Neurons and reflexes have their own lesson. Items for a teacher: NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { CompareView, Credit, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
 
 export const PAGES: PageInfo[] = [
@@ -87,4 +88,4 @@ export const CREDITS: Credit[] = [
   { id: 'neuron', what: 'Spinal cord motor neuron, 200× (resized)', by: 'Berkshire Community College Bioscience Image Library', licence: 'CC0 1.0', url: commons('Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850452).jpg') },
 ];
 
-export const content: LessonContent = { name: 'The Brain', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Brain', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

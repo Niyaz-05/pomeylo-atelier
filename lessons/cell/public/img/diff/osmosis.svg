@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M50 70 L50 250 Q50 262 62 262 L238 262 Q250 262 250 250 L250 70" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+<rect x="52" y="96" width="196" height="164" fill="#e8f3fc"/>
+<line x1="52" y1="96" x2="248" y2="96" stroke="#3f73c8" stroke-width="1.5"/>
+
+<line x1="150" y1="72" x2="150" y2="260" stroke="#1a1a1a" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="176" cy="120" r="6" fill="#e08a2e"/><circle cx="214" cy="132" r="6" fill="#e08a2e"/><circle cx="232" cy="176" r="6" fill="#e08a2e"/><circle cx="190" cy="166" r="6" fill="#e08a2e"/><circle cx="172" cy="214" r="6" fill="#e08a2e"/><circle cx="216" cy="222" r="6" fill="#e08a2e"/><circle cx="200" cy="248" r="6" fill="#e08a2e"/><circle cx="236" cy="110" r="6" fill="#e08a2e"/>
+<path d="M70 192 L208 192" fill="none" stroke="#3f73c8" stroke-width="4" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="182" font-size="19" text-anchor="start" fill="#3f73c8" font-weight="bold">Water</text>
+
+<path d="M50 70 L50 250 Q50 262 62 262 L238 262 Q250 262 250 250 L250 70" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="100" y="34" font-size="19" text-anchor="middle" fill="#1a1a1a">Dilute</text><text x="100" y="56" font-size="19" text-anchor="middle" fill="#1a1a1a">solution</text>
+<text x="200" y="34" font-size="19" text-anchor="middle" fill="#1a1a1a">Concentrated</text><text x="200" y="56" font-size="19" text-anchor="middle" fill="#1a1a1a">solution</text>
+<line x1="236" y1="110" x2="262" y2="120" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="236" cy="110" r="2.2"/><text x="267" y="115.5" text-anchor="start"><tspan x="267" dy="0">Sugar</tspan><tspan x="267" dy="21">particles</tspan></text>
+<line x1="150" y1="240" x2="150" y2="284" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="150" cy="240" r="2.2"/><text x="150" y="290" text-anchor="middle"><tspan x="150" dy="0">Selectively permeable membrane</tspan></text></svg>

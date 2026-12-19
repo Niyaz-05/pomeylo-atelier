@@ -4,6 +4,7 @@
  */
 import type { Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'lungs', label: 'Lungs', icon: 'parts', title: 'The lungs and air tubes', goal: 'By the end you can name the path air takes into the lungs.' },
@@ -141,4 +142,4 @@ export const CREDITS: Credit[] = [
   { id: 'smoker', what: 'Smoker’s macrophages with anthracotic stippling (resized format)', by: 'Mikael Häggström, M.D.', licence: 'CC0 1.0', url: commons('Histopathology_of_smoker%27s_macrophages_with_anthracotic_stippling.jpg') },
 ];
 
-export const content: LessonContent = { name: 'The Lungs', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Lungs', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

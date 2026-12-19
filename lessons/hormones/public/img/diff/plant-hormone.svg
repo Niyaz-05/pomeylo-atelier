@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<path d="M130 240 L270 240 L258 292 L142 292Z" fill="#d9a07a" stroke="#1a1a1a" stroke-width="1.8"/><rect x="124" y="232" width="152" height="12" fill="#c98a62" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M200 232 L200 50" stroke="#4d7a3a" stroke-width="6" stroke-linecap="round"/>
+<path d="M200 100 C178 92 160 96 150 110 C170 116 186 112 200 100Z M200 150 C222 142 240 146 250 160 C230 166 214 162 200 150Z M200 196 C178 188 160 192 150 206 C170 212 186 208 200 196Z" fill="#7bb661" stroke="#4d7a3a" stroke-width="1.2"/>
+<circle cx="200" cy="50" r="9" fill="#d9a400" stroke="#8a6a00"/>
+<circle cx="206" cy="82" r="3.5" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/><circle cx="194" cy="114" r="3.5" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/><circle cx="206" cy="146" r="3.5" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/><circle cx="194" cy="178" r="3.5" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/><path d="M226 70 L226 190" fill="none" stroke="#d9a400" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="206" y1="50" x2="252" y2="34" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="206" cy="50" r="2.2"/><text x="257" y="29.5" text-anchor="start"><tspan x="257" dy="0">Made at the</tspan><tspan x="257" dy="21">shoot tip</tspan></text>
+<line x1="229" y1="150" x2="262" y2="130" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="229" cy="150" r="2.2"/><text x="267" y="125.5" text-anchor="start"><tspan x="267" dy="0">Diffuses to</tspan><tspan x="267" dy="21">where it acts</tspan></text>
+<text x="16" y="262" font-size="18" text-anchor="start" fill="#1a1a1a">No glands,</text><text x="16" y="284" font-size="18" text-anchor="start" fill="#1a1a1a">no blood</text></svg>

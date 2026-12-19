@@ -1,6 +1,6 @@
 # pomeylo Atelier
 
-24 easy biology lessons for school students. Each lesson is its own website: 3D models, real photographs and microscope views, something to try, and a quiz.
+24 easy biology lessons for school students. Each lesson is its own website: 3D models, real photographs and microscope views, something to try, a quiz, and a Differences page with the "differentiate between" answers and drawings students write in the exam.
 
 ## Lessons
 

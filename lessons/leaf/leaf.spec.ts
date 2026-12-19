@@ -112,9 +112,10 @@ test('the 3D leaf: turn it over to the real underside and back', async ({ page }
 
 test('pages are numbered, titled and lead to the next one', async ({ page }) => {
   await open(page, 'leaf');
-  await expect(page.locator('nav b')).toHaveText(['1', '2', '3', '4', '5', '6']);
+  const pages = await page.locator('nav a').count();
   for (const [i, title] of ['Parts of a leaf', 'Layers of a leaf', 'How a leaf makes food', 'Inside the leaf', 'Dicot and monocot leaves'].entries()) {
     await expect(page.locator('header h1')).toHaveText(title);
+    await expect(page.locator('header .where')).toHaveText(`0${i + 1} / 0${pages}`);
     await expect(page.locator('.goal')).toBeVisible();
     await page.locator('.next', { hasText: `Next: ${i + 2}.` }).click();
   }

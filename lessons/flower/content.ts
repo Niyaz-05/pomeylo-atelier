@@ -3,6 +3,7 @@
  * Facts: docs/SYLLABUS.md, section 9. Items for a teacher: NOTES.md.
  */
 import type { CompareView, Credit, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
+import { DIFFERENCES } from './differences';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 
 export const PAGES: PageInfo[] = [
@@ -155,4 +156,4 @@ export const CREDITS: Credit[] = [
 export type StepPhoto = 'pollen' | 'tube' | 'ovary';
 export const STEP_PHOTOS: Record<StepPhoto, string> = { pollen: 'Real pollen', tube: 'Real pollen tubes', ovary: 'Real ovary slice' };
 
-export const content: LessonContent = { name: 'The Flower', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Flower', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

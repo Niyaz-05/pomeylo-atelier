@@ -3,6 +3,7 @@
  * Facts: docs/SYLLABUS.md, section 10. What it could not confirm, and items for a teacher: NOTES.md.
  */
 import type { Credit, Label, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
+import { DIFFERENCES } from './differences';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 
 export const PAGES: PageInfo[] = [
@@ -168,4 +169,4 @@ export const CREDITS: Credit[] = [
   { id: 'coconut', what: 'Coconut germinating on black sand beach, Hawaii (resized)', by: 'Wmpearl', licence: 'Public domain', url: commons('Coconut germinating on Black Sand Beach, Island of Hawaii.JPG') },
 ];
 
-export const content: LessonContent = { name: 'The Seed', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Seed', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

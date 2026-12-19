@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<circle cx="300" cy="80" r="50" fill="#fbfaf7" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M257 55 Q243 80 257 105" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M325 37 A50 50 0 0 1 325 123" fill="none" stroke="#d8473c" stroke-width="4"/>
+<ellipse cx="269" cy="80" rx="5.5" ry="21" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/><circle cx="300" cy="222" r="50" fill="#fbfaf7" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M257 197 Q243 222 257 247" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M325 179 A50 50 0 0 1 325 265" fill="none" stroke="#d8473c" stroke-width="4"/>
+<ellipse cx="269" cy="222" rx="5.5" ry="21" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<polyline points="20,66 269,66 318,80 346,89.8" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="20,94 269,94 318,80 346,70.2" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="20,80 350,80" fill="none" stroke="#1f8fd6" stroke-width="2"/><circle cx="318" cy="80" r="4.5" fill="#d8473c"/>
+<path d="M161 192 L179 192 Q172 222 179 252 L161 252 Q168 222 161 192Z" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<polyline points="20,208 170,208 269,201 350,222" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="20,236 170,236 269,243 350,222" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="20,222 350,222" fill="none" stroke="#1f8fd6" stroke-width="2"/><circle cx="350" cy="222" r="4.5" fill="#d8473c"/>
+<text x="10" y="22" font-size="17" text-anchor="start" fill="#1a1a1a">Far object: rays parallel</text>
+<line x1="318" y1="80" x2="300" y2="146" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="318" cy="80" r="2.2"/><text x="295" y="152" text-anchor="end"><tspan x="295" dy="0">Image in front of retina</tspan></text>
+<line x1="170" y1="192" x2="134" y2="172" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="170" cy="192" r="2.2"/><text x="129" y="178" text-anchor="end"><tspan x="129" dy="0">Concave lens</tspan></text>
+<line x1="350" y1="222" x2="360" y2="288" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="350" cy="222" r="2.2"/><text x="355" y="294" text-anchor="end"><tspan x="355" dy="0">Image on retina</tspan></text></svg>

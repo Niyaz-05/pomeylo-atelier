@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="10" y="150" width="380" height="40" fill="#f7d6d0"/><path d="M10 150 L390 150 M10 190 L390 190" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M30 92 C40 70 110 66 140 80 C150 88 140 104 118 104 C90 104 60 112 40 108 C28 104 26 98 30 92Z" fill="#f3c7a4" stroke="#1a1a1a" stroke-width="1.8"/>
+<path d="M86 108 L86 146" fill="none" stroke="#d9a400" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="170" r="4" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/><circle cx="170" cy="164" r="4" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/><circle cx="220" cy="176" r="4" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/><circle cx="270" cy="166" r="4" fill="#d9a400" stroke="#8a6a00" stroke-width="0.8"/>
+<g><path d="M284 214 L294 200 L312 202 L316 220 L304 236 L286 232Z" fill="#fbeee4" stroke="#1a1a1a" stroke-width="1.2"/><path d="M320 214 L330 200 L348 202 L352 220 L340 236 L322 232Z" fill="#fbeee4" stroke="#1a1a1a" stroke-width="1.2"/><path d="M356 214 L366 200 L384 202 L388 220 L376 236 L358 232Z" fill="#fbeee4" stroke="#1a1a1a" stroke-width="1.2"/></g>
+<path d="M300 190 L300 204" fill="none" stroke="#d9a400" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M336 190 L336 202" fill="none" stroke="#d9a400" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="120" y1="80" x2="160" y2="50" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="120" cy="80" r="2.2"/><text x="165" y="56" text-anchor="start"><tspan x="165" dy="0">Pancreas (gland)</tspan></text>
+<line x1="170" y1="164" x2="150" y2="236" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="170" cy="164" r="2.2"/><text x="145" y="242" text-anchor="end"><tspan x="145" dy="0">Insulin in blood</tspan></text>
+<line x1="372" y1="232" x2="380" y2="270" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="372" cy="232" r="2.2"/><text x="375" y="276" text-anchor="end"><tspan x="375" dy="0">Body cells</tspan></text></svg>

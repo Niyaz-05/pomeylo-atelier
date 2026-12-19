@@ -4,6 +4,7 @@
  */
 import type { CompareView, Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'organs', label: 'Organs', icon: 'parts', title: 'The food tube and its helpers', goal: 'By the end you can name the parts of the food tube and its helper organs.' },
@@ -149,4 +150,4 @@ export const CREDITS: Credit[] = [
   { id: 'amoeba', what: 'Amoeba proteus, locomotive form (cropped and resized)', by: 'SmallRex', licence: 'CC BY-SA 4.0', url: commons('Amoeba_proteus_locomotive_form.jpg') },
 ];
 
-export const content: LessonContent = { name: 'Digestion', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'Digestion', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

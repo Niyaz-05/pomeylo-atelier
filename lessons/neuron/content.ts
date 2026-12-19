@@ -2,6 +2,7 @@
  * Words, labels and parts for the Neuron and reflex lesson, in school language with the book term in brackets.
  * Facts: docs/SYLLABUS.md, "17. Neuron and reflex". Anything else is tagged "Beyond the book". See NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { CompareView, Credit, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 
@@ -163,4 +164,4 @@ export const CREDITS: Credit[] = [
   { id: 'touched', what: 'Touch-me-not leaves folding (resized)', by: 'Soubhik', licence: 'CC BY-SA 4.0', url: commons('Touch-me-Not_(%E0%A6%B2%E0%A6%9C%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%AC%E0%A6%A4%E0%A7%80).JPG') },
 ];
 
-export const content: LessonContent = { name: 'Neuron and reflex', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'Neuron and reflex', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

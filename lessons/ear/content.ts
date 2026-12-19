@@ -2,6 +2,7 @@
  * Words, labels and parts for the Ear lesson, in school language.
  * Facts: docs/SYLLABUS.md, section 19. The ear's structure is NOT confirmed from an official source: see NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
 
@@ -130,4 +131,4 @@ export const CREDITS: Credit[] = [
   { id: 'hair-cells', what: 'The organ of Corti of the mouse (panel A only, cropped)', by: 'Taylor RR, Jagger DJ, Forge A', licence: 'CC BY 4.0', url: commons('The_organ_of_Corti_of_the_mouse.png') },
 ];
 
-export const content: LessonContent = { name: 'The Ear', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Ear', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

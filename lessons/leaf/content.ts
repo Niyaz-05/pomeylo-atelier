@@ -4,6 +4,7 @@
  * in each picture's own pixels.
  */
 import type { CompareView, Label, LessonContent, PageInfo, Question, Slide as EngineSlide } from '../../src/engine/types';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'leaf', label: 'Leaf', icon: 'parts', title: 'Parts of a leaf', goal: 'By the end you can name the parts of a leaf.' },
@@ -190,7 +191,7 @@ export const COMPARE: CompareView[] = [
     },
     right: {
       name: 'Monocot slice: maize', image: '/img/slice-monocot.webp', size: [2400, 1353], crop: [300, 800],
-      marks: [{ name: 'Skin', at: [320, 408] }, { name: 'Middle cells', at: [715, 625] }, { name: 'Ring of cells', at: [572, 500], beyond: true }, { name: 'Midrib vein', at: [1140, 570] }, { name: 'Bulliform cells', at: [345, 635], beyond: true }],
+      marks: [{ name: 'Skin', at: [320, 408] }, { name: 'Middle cells', at: [915, 610] }, { name: 'Ring of cells', at: [572, 500], beyond: true }, { name: 'Midrib vein', at: [1140, 570] }, { name: 'Bulliform cells', at: [345, 635], beyond: true }],
     },
     note: 'Different plants, same idea. The two slices are shown at different magnifications.',
     rows: [
@@ -231,4 +232,4 @@ export const CREDITS: LessonContent['credits'] = [
   { id: 'banana', what: 'Banana leaf detail (resized)', by: 'Ton Rulkens', licence: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Banana_Leaf_Detail_(4534814136).jpg' },
 ];
 
-export const content: LessonContent = { name: 'The Leaf', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Leaf', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

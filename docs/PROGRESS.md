@@ -2,6 +2,8 @@
 
 **2026-12-03: all 24 lessons are built, reviewed from screenshots and live** (Vercel, project `<name>-atelier`).
 
+**2026-12-08:** new look after hefson.com (Outfit and IBM Plex Mono, off-white page, frosted cards, black sliding pill); picture credits moved to each lesson's `/credits.html` ("Sources" link at the end of the quiz); new **Differences** page after the quiz in all 24 lessons: 96 "differentiate between" questions with our own exam-style drawings (see `docs/PYQ.md`).
+
 | Lesson | Link |
 |---|---|
 | leaf | https://leaf-atelier.vercel.app |
@@ -33,6 +35,7 @@ Publish or update lessons: `sh tools/publish.sh <name>...`.
 
 ## Still open
 - Teacher review of the facts listed in each `lessons/<name>/NOTES.md` (reproductive also: parent/teacher review).
+- Teacher review of the Differences answers: points to check are in each `docs/pyq/<name>.md`; board years are from web-search summaries, not checked against official CBSE papers.
 - Code is at github.com/Niyaz-05/pomeylo-atelier.
 - Improvements: simpler-looking plant models (stem, plant-tissues, hormones); `ModelScreen` numbering gaps; numbers crowd on phones (skeleton, muscles); branded salt pack photo (hormones).
 - Photos still wanted (ask before downloading): see each NOTES.md.

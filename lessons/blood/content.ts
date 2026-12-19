@@ -4,6 +4,7 @@
  */
 import type { Credit, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { CodePart } from '../../src/engine/three/CodeStage';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'vessel', label: 'In a vessel', short: 'Vessel', icon: 'parts', title: 'What is in blood', goal: 'By the end you can name the parts of blood and their jobs.' },
@@ -95,4 +96,4 @@ export const CREDITS: Credit[] = [
   { id: 'plasma', what: 'Bag of plasma (cropped)', by: 'Andykatib', licence: 'CC0 1.0', url: commons('Plasma_bag,_9_April_2024.jpg') },
 ];
 
-export const content: LessonContent = { name: 'Blood', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'Blood', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<rect x="20" y="14" width="170" height="44" rx="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/><text x="105" y="34" font-size="18" text-anchor="middle" fill="#1a1a1a">Glucose</text><text x="105" y="52" font-size="16" text-anchor="middle" fill="#1a1a1a">(6 carbons)</text>
+<path d="M105 60 L105 98" fill="none" stroke="#1a1a1a" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><text x="116" y="84" font-size="16" text-anchor="start" fill="#1a1a1a">in cytoplasm</text>
+<rect x="20" y="100" width="170" height="44" rx="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/><text x="105" y="120" font-size="18" text-anchor="middle" fill="#1a1a1a">Pyruvate</text><text x="105" y="138" font-size="16" text-anchor="middle" fill="#1a1a1a">(3 carbons)</text>
+<path d="M105 146 L105 196" fill="none" stroke="#d8473c" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><text x="116" y="166" font-size="16" text-anchor="start" fill="#d8473c">oxygen used,</text><text x="116" y="184" font-size="16" text-anchor="start" fill="#d8473c">in mitochondria</text>
+<rect x="10" y="198" width="280" height="44" rx="8" fill="#eef6fc" stroke="#1a1a1a" stroke-width="1.8"/><text x="150" y="226" font-size="18" text-anchor="middle" fill="#1a1a1a">Carbon dioxide + water</text>
+<rect x="346" y="26" width="34" height="240" fill="#f2c230" stroke="#1a1a1a" stroke-width="1.5"/><text x="363" y="290" font-size="16" text-anchor="middle" fill="#1a1a1a">Energy</text><path d="M290 220 L340 220" fill="none" stroke="#f2c230" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="20" font-size="17" text-anchor="end" fill="#1a1a1a" font-weight="bold">A lot</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M20 125 L168 125 A32 32 0 0 1 168 175 L20 175Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="180" cy="150" r="32" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M205.5 124.5 L214 108 C240 112 252 140 242 160 L350 240 L332 270 L198 200 L192.3 183.8 A36 36 0 0 0 205.5 124.5Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M381 223 A214 214 0 0 1 344 288" fill="none" stroke="#c0503c" stroke-width="3" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<line x1="80" y1="150" x2="60" y2="80" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="80" cy="150" r="2.2"/><text x="65" y="86" text-anchor="start"><tspan x="65" dy="0">Upper arm bone</tspan></text>
+<line x1="300" y1="248" x2="240" y2="284" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="300" cy="248" r="2.2"/><text x="235" y="290" text-anchor="end"><tspan x="235" dy="0">Forearm bone</tspan></text>
+<line x1="180" y1="150" x2="120" y2="236" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="180" cy="150" r="2.2"/><text x="115" y="231.5" text-anchor="end"><tspan x="115" dy="0">Rounded end</tspan><tspan x="115" dy="21">in a notch</tspan></text>
+<text x="394" y="70" font-size="17" text-anchor="end" fill="#1a1a1a">Bends in one</text><text x="394" y="90" font-size="17" text-anchor="end" fill="#1a1a1a">direction only</text></svg>

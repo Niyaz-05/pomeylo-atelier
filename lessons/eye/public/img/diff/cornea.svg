@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<circle cx="250" cy="150" r="100" fill="#fbfaf7" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M300 64 A100 100 0 0 1 300 236" fill="none" stroke="#d8473c" stroke-width="5"/>
+<path d="M350 138 L390 136 L390 164 L350 162Z" fill="#f2d66b" stroke="#1a1a1a" stroke-width="1.6"/>
+<g opacity="1"><path d="M164 100 Q122 150 164 200" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="3"/></g>
+<path d="M170 94 L174 128 M170 206 L174 172" stroke="#6b4a26" stroke-width="6"/>
+<g opacity="0.35"><ellipse cx="188" cy="150" rx="14" ry="36" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M184 114 L186 84 L200 80 L198 116Z M184 186 L186 216 L200 220 L198 184Z" fill="#d9776a" stroke="#1a1a1a" stroke-width="1.2"/></g>
+<line x1="138" y1="122" x2="84" y2="76" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="138" cy="122" r="2.2"/><text x="12" y="40" font-size="19" text-anchor="start" fill="#1a1a1a">Cornea: clear</text><text x="12" y="62" font-size="19" text-anchor="start" fill="#1a1a1a">front bulge</text>
+<text x="16" y="258" font-size="18" text-anchor="start" fill="#1a1a1a">Most bending of</text><text x="16" y="280" font-size="18" text-anchor="start" fill="#1a1a1a">light happens here</text>
+<line x1="350" y1="100" x2="384" y2="50" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="350" cy="100" r="2.2"/><text x="379" y="56" text-anchor="end"><tspan x="379" dy="0">Retina</tspan></text></svg>

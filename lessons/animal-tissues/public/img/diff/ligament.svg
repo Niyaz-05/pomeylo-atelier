@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M166 0 L214 0 L216 108 C232 112 246 126 240 146 L140 146 C134 126 148 112 164 108Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M140 168 L240 168 C244 188 228 196 218 200 L214 300 L168 300 L164 200 C152 196 136 188 140 168Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<g opacity="1"><rect x="140" y="146" width="100" height="7" rx="3" fill="#dfeaf3" stroke="#1a1a1a" stroke-width="1"/><rect x="140" y="161" width="100" height="7" rx="3" fill="#dfeaf3" stroke="#1a1a1a" stroke-width="1"/></g>
+<g opacity="1">
+<path d="M136 120 L148 120 L150 196 L138 196Z" fill="#efe2b4" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M232 120 L244 120 L242 196 L230 196Z" fill="#efe2b4" stroke="#1a1a1a" stroke-width="1.5"/>
+</g>
+<g opacity="0.35">
+<path d="M222 6 C262 10 286 40 280 80 C276 104 262 112 254 116 L240 116 C236 90 228 40 222 6Z" fill="#f4c9ae" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M232 20 C244 50 248 80 248 110 M244 16 C258 46 262 80 254 112 M256 24 C268 50 272 80 262 108" fill="none" stroke="#d99a7a" stroke-width="1.2"/>
+<path d="M240 116 L254 116 C262 150 258 196 222 236 L214 226 C244 190 246 150 240 116Z" fill="#f7f1e6" stroke="#1a1a1a" stroke-width="1.8"/>
+</g>
+<line x1="142" y1="158" x2="110" y2="100" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="142" cy="158" r="2.2"/><text x="105" y="85" text-anchor="end"><tspan x="105" dy="0">Ligament:</tspan><tspan x="105" dy="21">joins bone</tspan><tspan x="105" dy="21">to bone</tspan></text>
+<line x1="236" y1="186" x2="290" y2="228" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="236" cy="186" r="2.2"/><text x="295" y="234" text-anchor="start"><tspan x="295" dy="0">Ligament</tspan></text>
+<line x1="190" y1="150" x2="290" y2="130" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="190" cy="150" r="2.2"/><text x="295" y="136" text-anchor="start"><tspan x="295" dy="0">Cartilage</tspan></text>
+<line x1="190" y1="260" x2="110" y2="262" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="190" cy="260" r="2.2"/><text x="105" y="268" text-anchor="end"><tspan x="105" dy="0">Bone</tspan></text>
+<line x1="180" y1="40" x2="110" y2="30" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="180" cy="40" r="2.2"/><text x="105" y="36" text-anchor="end"><tspan x="105" dy="0">Bone</tspan></text></svg>

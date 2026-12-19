@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<rect x="194" y="250" width="12" height="50" fill="#9fcf86" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M182 236 Q104 214 112 106 Q150 150 192 228Z" fill="#f7c6d6" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M218 236 Q296 214 288 106 Q250 150 208 228Z" fill="#f7c6d6" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M178 246 Q138 238 124 208 Q160 214 186 238Z" fill="#7bb661" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M222 246 Q262 238 276 208 Q240 214 214 238Z" fill="#7bb661" stroke="#1a1a1a" stroke-width="1.5"/>
+<ellipse cx="200" cy="246" rx="30" ry="11" fill="#9fcf86" stroke="#1a1a1a" stroke-width="1.5"/>
+<ellipse cx="200" cy="208" rx="22" ry="30" fill="#f6e0b8" stroke="#1a1a1a" stroke-width="1.6"/>
+<ellipse cx="203" cy="194" rx="5" ry="4" fill="#fff" stroke="#1a1a1a"/><line x1="200" y1="194" x2="194" y2="194" stroke="#1a1a1a"/><ellipse cx="203" cy="208" rx="5" ry="4" fill="#fff" stroke="#1a1a1a"/><line x1="200" y1="208" x2="194" y2="208" stroke="#1a1a1a"/><ellipse cx="203" cy="222" rx="5" ry="4" fill="#fff" stroke="#1a1a1a"/><line x1="200" y1="222" x2="194" y2="222" stroke="#1a1a1a"/>
+<path d="M196 180 L196 106 L204 106 L204 180" fill="#f6e0b8" stroke="#1a1a1a" stroke-width="1.5"/>
+<ellipse cx="200" cy="101" rx="16" ry="7" fill="#e9a3bd" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M188 238 Q160 200 160 138 M212 238 Q240 200 240 138" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<ellipse cx="160" cy="124" rx="8" ry="15" fill="#f3d36b" stroke="#1a1a1a" stroke-width="1.5"/><ellipse cx="240" cy="124" rx="8" ry="15" fill="#f3d36b" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="154" y1="120" x2="95" y2="70" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="154" cy="120" r="2.2"/><text x="90" y="76" text-anchor="end"><tspan x="90" dy="0">Anther</tspan></text>
+<line x1="125" y1="170" x2="95" y2="140" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="125" cy="170" r="2.2"/><text x="90" y="146" text-anchor="end"><tspan x="90" dy="0">Petal</tspan></text>
+<line x1="166" y1="196" x2="95" y2="200" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="166" cy="196" r="2.2"/><text x="90" y="206" text-anchor="end"><tspan x="90" dy="0">Filament</tspan></text>
+<line x1="140" y1="222" x2="95" y2="258" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="140" cy="222" r="2.2"/><text x="90" y="264" text-anchor="end"><tspan x="90" dy="0">Sepal</tspan></text>
+<line x1="214" y1="100" x2="305" y2="60" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="214" cy="100" r="2.2"/><text x="310" y="66" text-anchor="start"><tspan x="310" dy="0">Stigma</tspan></text>
+<line x1="204" y1="140" x2="305" y2="118" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="204" cy="140" r="2.2"/><text x="310" y="124" text-anchor="start"><tspan x="310" dy="0">Style</tspan></text>
+<line x1="222" y1="214" x2="305" y2="176" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="222" cy="214" r="2.2"/><text x="310" y="182" text-anchor="start"><tspan x="310" dy="0">Ovary</tspan></text>
+<line x1="207" y1="208" x2="305" y2="236" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="207" cy="208" r="2.2"/><text x="310" y="242" text-anchor="start"><tspan x="310" dy="0">Ovule</tspan></text></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M200 30 C270 40 300 120 290 190 C280 250 240 280 200 280 C160 280 120 250 110 190 C100 120 130 40 200 30Z" fill="#f3d36b" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M170 170 C150 200 152 250 182 266 C206 256 212 210 196 172Z" fill="#fff6d6" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M184 196 C196 210 196 236 186 250" fill="none" stroke="#7bb661" stroke-width="5" stroke-linecap="round"/>
+<line x1="166" y1="200" x2="300" y2="186" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="166" cy="200" r="2.2"/><text x="305" y="181.5" text-anchor="start"><tspan x="305" dy="0">One thin</tspan><tspan x="305" dy="21">cotyledon</tspan></text>
+<line x1="188" y1="222" x2="310" y2="262" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="188" cy="222" r="2.2"/><text x="315" y="268" text-anchor="start"><tspan x="315" dy="0">Embryo</tspan></text>
+<line x1="240" y1="100" x2="320" y2="70" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="240" cy="100" r="2.2"/><text x="325" y="65.5" text-anchor="start"><tspan x="325" dy="0">Stored</tspan><tspan x="325" dy="21">food</tspan></text>
+<text x="392" y="30" font-size="17" text-anchor="end" fill="#1a1a1a" font-weight="bold">Does not split</text></svg>

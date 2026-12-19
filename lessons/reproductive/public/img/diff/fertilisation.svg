@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<path d="M180 30 C176 24 224 24 220 30 L212 46 L208 150 C250 160 270 200 266 236 C262 276 230 292 200 292 C170 292 138 276 134 236 C130 200 150 160 192 150 L188 46Z" fill="#cfe5b8" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="200" cy="22" r="8" fill="#e9b400" stroke="#1a1a1a" stroke-width="1.3"/>
+<path d="M200 28 C202 80 196 130 202 170 C206 196 204 214 200 228" fill="none" stroke="#c98a10" stroke-width="3"/>
+<ellipse cx="200" cy="240" rx="40" ry="30" fill="#f6efd9" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="200" cy="248" r="11" fill="#fbe3cf" stroke="#1a1a1a" stroke-width="1.6"/><circle cx="200" cy="248" r="4" fill="#9b6a4a"/>
+<circle cx="200" cy="230" r="4" fill="#3f73c8"/>
+<line x1="206" y1="22" x2="260" y2="22" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="206" cy="22" r="2.2"/><text x="265" y="28" text-anchor="start"><tspan x="265" dy="0">Pollen grain</tspan></text>
+<line x1="202" y1="110" x2="260" y2="90" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="202" cy="110" r="2.2"/><text x="265" y="96" text-anchor="start"><tspan x="265" dy="0">Pollen tube</tspan></text>
+<line x1="198" y1="230" x2="150" y2="120" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="198" cy="230" r="2.2"/><text x="145" y="115.5" text-anchor="end"><tspan x="145" dy="0">Male germ</tspan><tspan x="145" dy="21">cell</tspan></text>
+<line x1="209" y1="252" x2="290" y2="262" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="209" cy="252" r="2.2"/><text x="295" y="268" text-anchor="start"><tspan x="295" dy="0">Egg cell</tspan></text>
+<line x1="162" y1="240" x2="110" y2="190" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="162" cy="240" r="2.2"/><text x="105" y="196" text-anchor="end"><tspan x="105" dy="0">Ovule</tspan></text>
+<text x="10" y="270" font-size="18" text-anchor="start" fill="#1a1a1a">Inside the</text><text x="10" y="292" font-size="18" text-anchor="start" fill="#1a1a1a">ovary</text></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M166 0 L214 0 L216 104 C240 110 262 122 262 140 C262 152 250 156 236 152 L144 152 C130 156 118 152 118 140 C118 122 140 110 164 104Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M124 162 L256 162 C262 172 256 184 240 188 L218 194 L216 300 L164 300 L162 194 L140 188 C124 184 118 172 124 162Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="128" y="150" width="124" height="10" rx="5" fill="#b9d3e6" stroke="#1a1a1a" stroke-width="1"/>
+<g opacity="0.35">
+<path d="M150 0 L230 0 C236 40 222 70 200 88 L180 88 C158 70 144 40 150 0Z" fill="#d9776a" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M180 86 L200 86 L198 116 L182 116Z" fill="#f7f3e8" stroke="#1a1a1a" stroke-width="1.2"/>
+</g>
+<ellipse cx="190" cy="132" rx="20" ry="22" fill="#f3ead8" stroke="#1a1a1a" stroke-width="1.8"/>
+<g opacity="1">
+<path d="M118 118 L132 118 L136 196 L122 196Z" fill="#f7f3e8" stroke="#1a1a1a" stroke-width="2.2"/>
+<path d="M262 118 L248 118 L244 196 L258 196Z" fill="#f7f3e8" stroke="#1a1a1a" stroke-width="2.2"/>
+</g>
+<line x1="126" y1="160" x2="110" y2="230" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="126" cy="160" r="2.2"/><text x="105" y="215" text-anchor="end"><tspan x="105" dy="0">Ligament:</tspan><tspan x="105" dy="21">joins bone</tspan><tspan x="105" dy="21">to bone</tspan></text>
+<line x1="254" y1="160" x2="270" y2="230" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="254" cy="160" r="2.2"/><text x="275" y="236" text-anchor="start"><tspan x="275" dy="0">Ligament</tspan></text>
+<line x1="208" y1="98" x2="270" y2="40" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="208" cy="98" r="2.2"/><text x="275" y="46" text-anchor="start"><tspan x="275" dy="0">Thigh bone</tspan></text></svg>

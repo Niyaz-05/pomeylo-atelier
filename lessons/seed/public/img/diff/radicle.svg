@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<ellipse cx="150" cy="160" rx="62" ry="50" fill="#f3e1a6" stroke="#1a1a1a" stroke-width="2"/>
+<ellipse cx="250" cy="160" rx="62" ry="50" fill="#f3e1a6" stroke="#1a1a1a" stroke-width="2"/>
+<g opacity="0.3"><path d="M200 140 L200 70" stroke="#7bb661" stroke-width="6" stroke-linecap="round"/>
+<path d="M200 74 Q176 46 168 60 Q180 76 200 74Z M200 74 Q224 46 232 60 Q220 76 200 74Z" fill="#7bb661" stroke="#1a1a1a" stroke-width="1.5"/></g>
+<g opacity="1"><path d="M200 180 C204 220 196 250 204 290" fill="none" stroke="#1a1a1a" stroke-width="9" stroke-linecap="round"/><path d="M200 180 C204 220 196 250 204 290" fill="none" stroke="#f6efe2" stroke-width="6" stroke-linecap="round"/></g>
+<line x1="130" y1="160" x2="60" y2="250" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="130" cy="160" r="2.2"/><text x="60" y="256" text-anchor="middle"><tspan x="60" dy="0">Cotyledon</tspan></text>
+<line x1="204" y1="260" x2="270" y2="262" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="204" cy="260" r="2.2"/><text x="275" y="257.5" text-anchor="start"><tspan x="275" dy="0">Radicle</tspan><tspan x="275" dy="21">(future root)</tspan></text>
+<text x="14" y="40" font-size="17" text-anchor="start" fill="#1a1a1a" font-weight="bold">Grows down</text></svg>

@@ -4,6 +4,7 @@
  */
 import type { CompareView, Credit, Label, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { CodePart } from '../../src/engine/three/CodeStage';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'microbes', label: 'Microbes', short: 'Meet', icon: 'parts', title: 'Meet the microbes', goal: 'By the end you can name the main groups of microbes.' },
@@ -194,4 +195,4 @@ export const CREDITS: Credit[] = [
   { id: 'nodules', what: 'Clover root nodules (cropped, resized)', by: 'Bwiltz', licence: 'CC BY-SA 4.0', url: commons('Clover root nodules.jpg') },
 ];
 
-export const content: LessonContent = { name: 'Microbes', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'Microbes', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

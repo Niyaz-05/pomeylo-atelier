@@ -6,5 +6,5 @@
 .inset figcaption { font-size: 0.875rem; padding: 3px 8px; line-height: 1.25; }
 .slide-time { display: flex; flex-direction: column; font-size: 0.875rem; }
 .slide-time input { width: 100%; min-height: 44px; }
-.row button[data-mark='right'] { background: #254a1c; border-color: var(--accent); font-weight: 650; }
-.row button[data-mark='wrong'] { background: #4d2119; border-color: #ff7a5c; }
+.row button[data-mark='right'] { background: #e6f4ea; border-color: var(--accent); color: #0d4f25; font-weight: 650; }
+.row button[data-mark='wrong'] { background: #fdeae4; border-color: #d4532e; color: #8a2a10; }

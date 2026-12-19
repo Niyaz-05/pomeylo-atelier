@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M70 150 C70 60 200 40 290 80 C340 100 340 200 290 220 C200 260 70 240 70 150Z" fill="#c9925a" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M84 150 C84 74 200 58 284 92 C326 110 326 190 284 208 C200 244 84 226 84 150Z" fill="#f3e1a6" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M286 120 C304 132 306 168 286 182 C270 170 270 132 286 120Z" fill="#e8d07a" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M286 182 C300 196 312 214 318 230" fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/><path d="M286 182 C300 196 312 214 318 230" fill="none" stroke="#f6efe2" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M286 120 l-10 -14 M286 120 l10 -14" stroke="#7bb661" stroke-width="3"/>
+<line x1="150" y1="64" x2="150" y2="24" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="150" cy="64" r="2.2"/><text x="150" y="30" text-anchor="middle"><tspan x="150" dy="0">Tough seed coat</tspan></text>
+<line x1="180" y1="160" x2="60" y2="270" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="180" cy="160" r="2.2"/><text x="65" y="276" text-anchor="start"><tspan x="65" dy="0">Cotyledon (stored food)</tspan></text>
+<line x1="296" y1="140" x2="392" y2="72" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="296" cy="140" r="2.2"/><text x="387" y="78" text-anchor="end"><tspan x="387" dy="0">Embryo</tspan></text>
+<text x="392" y="40" font-size="17" text-anchor="end" fill="#1a1a1a" font-weight="bold">After fertilisation</text></svg>

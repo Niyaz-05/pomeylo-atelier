@@ -2,6 +2,7 @@
  * Words, labels and parts for the Reproductive system lesson, in plain school language.
  * Facts: docs/SYLLABUS.md, section 24. Items for a teacher or parent: NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
 
@@ -169,4 +170,4 @@ export const CREDITS: Credit[] = [
   { id: 'lining', what: 'Proliferative phase endometrium, very low magnification (resized)', by: 'Nephron', licence: 'CC BY-SA 3.0', url: commons('Proliferative_phase_endometrium_--_very_low_mag.jpg') },
 ];
 
-export const content: LessonContent = { name: 'The Reproductive System', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Reproductive System', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

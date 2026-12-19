@@ -3,6 +3,7 @@
  * Facts: docs/SYLLABUS.md (section 5, Plant tissues). Items for a teacher: NOTES.md.
  */
 import type { CompareView, Credit, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
+import { DIFFERENCES } from './differences';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 
 export const PAGES: PageInfo[] = [
@@ -199,4 +200,4 @@ export const CREDITS: Credit[] = [
   credit('bundle', 'Vascular bundle in a young sunflower stem', 'Herbaceous Dicot Stem Collateral Vascular Bundle in Young Helianthus (36834309183).jpg'),
 ];
 
-export const content: LessonContent = { name: 'Plant Tissues', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'Plant Tissues', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

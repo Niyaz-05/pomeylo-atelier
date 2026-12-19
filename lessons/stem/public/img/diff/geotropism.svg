@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<rect x="0" y="262" width="400" height="38" fill="#f3e6d3"/>
+<path d="M100 200 L210 160 L238 236 L132 266Z" fill="#d98c5f" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M210 160 L238 236" stroke="#1a1a1a" stroke-width="6"/>
+<path d="M224 198 C270 190 300 150 300 70" fill="none" stroke="#7bb661" stroke-width="5" stroke-linecap="round"/><path d="M300 70 Q288.7699904600286 52.368015263954206 268 50 Q279.2300095399714 67.6319847360458 300 70Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M300 70 L271.2 52" stroke="#3d7a2a" stroke-width="1"/><path d="M300 70 Q320.3222729726477 66.25764496270135 330 48 Q309.6777270273523 51.74235503729865 300 70Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M300 70 L327 50.2" stroke="#3d7a2a" stroke-width="1"/><path d="M296 120 Q315.4795908857482 125.8775453144893 332 114 Q312.5204091142518 108.1224546855107 296 120Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M296 120 L328.4 114.6" stroke="#3d7a2a" stroke-width="1"/>
+<path d="M236 214 C280 220 290 240 296 288 M236 222 C262 236 262 260 258 290 M234 206 C300 210 330 240 340 290" fill="none" stroke="#8a6a44" stroke-width="2.4"/>
+<line x1="298" y1="96" x2="200" y2="50" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="298" cy="96" r="2.2"/><text x="195" y="45.5" text-anchor="end"><tspan x="195" dy="0">Shoot grows</tspan><tspan x="195" dy="21">up</tspan></text>
+<line x1="262" y1="282" x2="180" y2="288" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="262" cy="282" r="2.2"/><text x="175" y="294" text-anchor="end"><tspan x="175" dy="0">Roots grow down</tspan></text>
+<line x1="150" y1="230" x2="30" y2="150" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="150" cy="230" r="2.2"/><text x="35" y="145.5" text-anchor="start"><tspan x="35" dy="0">Pot on</tspan><tspan x="35" dy="21">its side</tspan></text></svg>

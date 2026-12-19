@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="120" width="400" height="180" fill="#f3e6d3"/><line x1="0" y1="120" x2="400" y2="120" stroke="#8a6a44" stroke-width="2"/>
+<rect x="135" y="20" width="10" height="100" fill="#cfe5bd" stroke="#1a1a1a" stroke-width="1.3"/>
+<path d="M135 100 Q109.42718872423573 76.71843382729281 75 80 Q100.57281127576427 103.28156617270719 135 100Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M135 100 L81 82" stroke="#3d7a2a" stroke-width="1"/><path d="M145 80 Q179.81956508821793 82.14426842241252 205 58 Q170.18043491178207 55.85573157758748 145 80Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M145 80 L199 60.2" stroke="#3d7a2a" stroke-width="1"/><path d="M135 55 Q116.0582349461868 30.37867719544417 85 31 Q103.9417650538132 55.62132280455583 135 55Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M135 55 L90 33.4" stroke="#3d7a2a" stroke-width="1"/>
+<path d="M137 148 Q112 160 90 190 M143 168 Q168 178 190 206 M138 200 Q118 212 104 236 M142 222 Q160 232 172 254 M136 128 Q118 134 100 150 M144 132 Q164 138 182 152" fill="none" stroke="#8a6a44" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M133 120 C133 180 137 240 140 288 C143 240 147 180 147 120Z" fill="#f6efe2" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="141" y1="260" x2="210" y2="270" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="141" cy="260" r="2.2"/><text x="215" y="276" text-anchor="start"><tspan x="215" dy="0">Main root (taproot)</tspan></text>
+<line x1="186" y1="204" x2="230" y2="190" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="186" cy="204" r="2.2"/><text x="235" y="196" text-anchor="start"><tspan x="235" dy="0">Side roots</tspan></text></svg>

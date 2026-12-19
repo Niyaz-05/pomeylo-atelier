@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<rect x="70" y="140" width="14" height="40" fill="#a8d48c" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M84 160 C120 120 260 120 300 150 C260 180 120 196 84 160Z" fill="#f6e0b8" stroke="#1a1a1a" stroke-width="2"/>
+<ellipse cx="130" cy="158" rx="9" ry="7" fill="#fff" stroke="#1a1a1a" stroke-width="1.3"/><ellipse cx="170" cy="158" rx="9" ry="7" fill="#fff" stroke="#1a1a1a" stroke-width="1.3"/><ellipse cx="210" cy="158" rx="9" ry="7" fill="#fff" stroke="#1a1a1a" stroke-width="1.3"/><ellipse cx="250" cy="158" rx="9" ry="7" fill="#fff" stroke="#1a1a1a" stroke-width="1.3"/>
+<path d="M300 150 L350 120" stroke="#1a1a1a" stroke-width="6"/><path d="M300 150 L350 120" stroke="#f6e0b8" stroke-width="3.5"/>
+<ellipse cx="356" cy="116" rx="14" ry="8" fill="#e9a3bd" stroke="#1a1a1a" stroke-width="1.6" transform="rotate(-30 356 116)"/>
+<path d="M84 150 Q60 100 110 70 Q120 120 96 154Z M84 170 Q60 220 110 250 Q120 200 96 166Z" fill="#f7c6d6" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="250" y1="158" x2="270" y2="230" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="250" cy="158" r="2.2"/><text x="275" y="236" text-anchor="start"><tspan x="275" dy="0">Ovules</tspan></text>
+<line x1="200" y1="136" x2="200" y2="60" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="200" cy="136" r="2.2"/><text x="200" y="66" text-anchor="middle"><tspan x="200" dy="0">Ovary</tspan></text>
+<line x1="326" y1="135" x2="330" y2="70" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="326" cy="135" r="2.2"/><text x="335" y="76" text-anchor="start"><tspan x="335" dy="0">Style</tspan></text>
+<line x1="100" y1="92" x2="60" y2="30" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="100" cy="92" r="2.2"/><text x="65" y="36" text-anchor="start"><tspan x="65" dy="0">Petal</tspan></text></svg>

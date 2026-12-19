@@ -2,6 +2,7 @@
  * Words, labels and parts for the Eye lesson, in school language with the book term in brackets.
  * Facts: docs/SYLLABUS.md, section 18. Items for a teacher: NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { CompareView, Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
 
@@ -165,7 +166,7 @@ export const CREDITS: Credit[] = [
   { id: 'cataract-after', what: 'The same picture, after surgery (cut out, resized)', by: 'wpotthoff', licence: 'CC BY-SA 4.0', url: commons('Cataract_Before_%26_After_Cataract_Surgery.png') },
 ];
 
-export const content: LessonContent = { name: 'The Eye', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, models: MODELS };
+export const content: LessonContent = { name: 'The Eye', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, models: MODELS, differences: DIFFERENCES };
 
 // The socket view shows the same eye with the tear parts and bones round it.
 MODELS.socket!.parts = [...MODELS.outside!.parts, ...SOCKET_ONLY];

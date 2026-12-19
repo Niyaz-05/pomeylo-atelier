@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<rect x="141" y="30" width="18" height="270" fill="#cfe5bd" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M141 32 Q150 4 159 32Z" fill="#7bb661" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M139 70 Q150 75 161 70" fill="none" stroke="#1a1a1a" stroke-width="2.5"/><path d="M139 150 Q150 155 161 150" fill="none" stroke="#1a1a1a" stroke-width="2.5"/><path d="M139 230 Q150 235 161 230" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+<path d="M141 70 Q95.50663826534183 39.74518157252402 41 36 Q86.49336173465817 66.25481842747598 141 70Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M141 70 L51 39.4" stroke="#3d7a2a" stroke-width="1"/><path d="M159 150 Q213.50663826534182 146.25481842747598 259 116 Q204.49336173465818 119.74518157252402 159 150Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M159 150 L249 119.4" stroke="#3d7a2a" stroke-width="1"/><path d="M141 230 Q95.50663826534183 199.74518157252402 41 196 Q86.49336173465817 226.25481842747598 141 230Z" fill="#7bb661" fill-opacity="0.6" stroke="#1a1a1a" stroke-width="1.5"/><path d="M141 230 L51 199.4" stroke="#3d7a2a" stroke-width="1"/>
+<ellipse cx="167" cy="141" rx="5" ry="7" fill="#7bb661" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="152" y1="16" x2="250" y2="28" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="152" cy="16" r="2.2"/><text x="255" y="34" text-anchor="start"><tspan x="255" dy="0">Bud</tspan></text>
+<line x1="160" y1="72" x2="250" y2="76" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="160" cy="72" r="2.2"/><text x="255" y="82" text-anchor="start"><tspan x="255" dy="0">Node</tspan></text>
+<line x1="152" y1="110" x2="250" y2="112" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="152" cy="110" r="2.2"/><text x="255" y="118" text-anchor="start"><tspan x="255" dy="0">Internode</tspan></text>
+<line x1="232" y1="128" x2="300" y2="180" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="232" cy="128" r="2.2"/><text x="305" y="186" text-anchor="start"><tspan x="305" dy="0">Leaf</tspan></text>
+<line x1="171" y1="145" x2="250" y2="236" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="171" cy="145" r="2.2"/><text x="255" y="231.5" text-anchor="start"><tspan x="255" dy="0">Bud in the</tspan><tspan x="255" dy="21">leaf angle</tspan></text>
+<path d="M48 178 L48 104" fill="none" stroke="#1a1a1a" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><text x="14" y="94" font-size="17" text-anchor="start" fill="#1a1a1a">Grows up</text></svg>

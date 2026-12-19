@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<circle cx="300" cy="80" r="50" fill="#fbfaf7" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M257 55 Q243 80 257 105" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M325 37 A50 50 0 0 1 325 123" fill="none" stroke="#d8473c" stroke-width="4"/>
+<ellipse cx="269" cy="80" rx="5.5" ry="21" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/><circle cx="300" cy="222" r="50" fill="#fbfaf7" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M257 197 Q243 222 257 247" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M325 179 A50 50 0 0 1 325 265" fill="none" stroke="#d8473c" stroke-width="4"/>
+<ellipse cx="269" cy="222" rx="5.5" ry="21" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<polyline points="46,80 269,62 350,76.04" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="350,76.04 392,80" fill="none" stroke="#1f8fd6" stroke-width="2" stroke-dasharray="5 4"/><polyline points="46,80 269,98 350,83.96" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="350,83.96 392,80" fill="none" stroke="#1f8fd6" stroke-width="2" stroke-dasharray="5 4"/><polyline points="46,80 350,80" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="350,80 392,80" fill="none" stroke="#1f8fd6" stroke-width="2" stroke-dasharray="5 4"/><circle cx="392" cy="80" r="4.5" fill="#d8473c"/><circle cx="46" cy="80" r="4.5" fill="#1a1a1a"/>
+<path d="M170 192 Q188 222 170 252 Q152 222 170 192Z" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<polyline points="46,222 170,205.8 269,204 350,222" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="46,222 170,238.2 269,240 350,222" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="46,222 350,222" fill="none" stroke="#1f8fd6" stroke-width="2"/><circle cx="350" cy="222" r="4.5" fill="#d8473c"/><circle cx="46" cy="222" r="4.5" fill="#1a1a1a"/>
+<text x="46" y="66" font-size="19" text-anchor="middle" fill="#1a1a1a" font-weight="bold">N</text><text x="46" y="208" font-size="19" text-anchor="middle" fill="#1a1a1a" font-weight="bold">N</text>
+<text x="10" y="22" font-size="17" text-anchor="start" fill="#1a1a1a">Near object N: rays spread</text>
+<line x1="392" y1="80" x2="380" y2="146" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="392" cy="80" r="2.2"/><text x="375" y="152" text-anchor="end"><tspan x="375" dy="0">Image behind retina</tspan></text>
+<line x1="170" y1="192" x2="134" y2="172" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="170" cy="192" r="2.2"/><text x="129" y="178" text-anchor="end"><tspan x="129" dy="0">Convex lens</tspan></text>
+<line x1="350" y1="222" x2="360" y2="288" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="350" cy="222" r="2.2"/><text x="355" y="294" text-anchor="end"><tspan x="355" dy="0">Image on retina</tspan></text></svg>

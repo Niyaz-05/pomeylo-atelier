@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M32 92 C28 66 54 52 72 58 C86 46 114 62 110 86 C124 100 106 128 82 124 C66 136 36 126 38 108 C24 104 26 96 32 92Z" fill="#f3e3c2" stroke="#1a1a1a" stroke-width="2"/><circle cx="70" cy="92" r="9" fill="#b49ad0" stroke="#1a1a1a" stroke-width="1.2"/>
+<path d="M122 92 L150 92" fill="none" stroke="#1a1a1a" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 92 C160 58 196 50 216 62 C232 72 240 76 254 66 C276 50 312 60 310 92 C312 124 276 134 254 118 C240 108 232 112 216 122 C196 134 160 126 164 92Z" fill="#f3e3c2" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="204" cy="92" r="9" fill="#b49ad0" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="274" cy="92" r="9" fill="#b49ad0" stroke="#1a1a1a" stroke-width="1.2"/>
+<path d="M238 132 L238 168" fill="none" stroke="#1a1a1a" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M138 222 C134.8 201.2 155.6 190 170 194.8 C181.2 185.2 203.6 198 200.4 217.2 C211.6 228.4 197.2 250.8 178 247.6 C165.2 257.2 141.2 249.2 142.8 234.8 C131.6 231.6 133.2 225.2 138 222Z" fill="#f3e3c2" stroke="#1a1a1a" stroke-width="2"/><circle cx="170" cy="222" r="8" fill="#b49ad0" stroke="#1a1a1a" stroke-width="1.2"/><path d="M274 222 C270.8 201.2 291.6 190 306 194.8 C317.2 185.2 339.6 198 336.4 217.2 C347.6 228.4 333.2 250.8 314 247.6 C301.2 257.2 277.2 249.2 278.8 234.8 C267.6 231.6 269.2 225.2 274 222Z" fill="#f3e3c2" stroke="#1a1a1a" stroke-width="2"/><circle cx="306" cy="222" r="8" fill="#b49ad0" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="70" y1="92" x2="40" y2="24" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="70" cy="92" r="2.2"/><text x="45" y="30" text-anchor="start"><tspan x="45" dy="0">Nucleus</tspan></text>
+<text x="72" y="160" font-size="17" text-anchor="middle" fill="#1a1a1a">Amoeba</text>
+<text x="238" y="30" font-size="17" text-anchor="middle" fill="#1a1a1a">Nucleus divides</text>
+<text x="238" y="290" font-size="19" text-anchor="middle" fill="#1a1a1a">Two daughter cells</text></svg>

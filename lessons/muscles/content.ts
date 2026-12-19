@@ -4,6 +4,7 @@
  */
 import type { Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'muscles', label: 'Muscles', icon: 'parts', title: 'The muscles of your body', goal: 'By the end you can find some big muscles and say what muscles do.' },
@@ -121,4 +122,4 @@ export const CREDITS: Credit[] = [
   { id: 'arm', what: 'Photo: bent arm (resized)', by: 'Daniel64 from Pixabay', licence: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:BicepsFromSIte.jpg' },
 ];
 
-export const content: LessonContent = { name: 'Muscles', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, models: MODELS };
+export const content: LessonContent = { name: 'Muscles', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, models: MODELS, differences: DIFFERENCES };

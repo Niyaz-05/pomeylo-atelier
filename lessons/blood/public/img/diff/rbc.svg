@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<circle cx="120" cy="112" r="56" fill="#d8473c" stroke="#8f231c" stroke-width="1.3"/><circle cx="120" cy="112" r="25.2" fill="#e98a80"/>
+<path d="M64 238 C64 222 88 220 100 228 C110 234 130 234 140 228 C152 220 176 222 176 238 C176 254 152 256 140 248 C130 242 110 242 100 248 C88 256 64 254 64 238Z" fill="#d8473c" stroke="#8f231c" stroke-width="1.3"/>
+<text x="120" y="34" font-size="16" text-anchor="middle" fill="#1a1a1a">From above</text><text x="120" y="288" font-size="16" text-anchor="middle" fill="#1a1a1a">From the side</text>
+<line x1="160" y1="78" x2="214" y2="58" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="160" cy="78" r="2.2"/><text x="219" y="53.5" text-anchor="start"><tspan x="219" dy="0">Red: full of</tspan><tspan x="219" dy="21">haemoglobin</tspan></text>
+<line x1="124" y1="116" x2="214" y2="140" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="124" cy="116" r="2.2"/><text x="219" y="135.5" text-anchor="start"><tspan x="219" dy="0">Thin middle,</tspan><tspan x="219" dy="21">no nucleus</tspan></text>
+<line x1="170" y1="236" x2="214" y2="232" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="170" cy="236" r="2.2"/><text x="219" y="227.5" text-anchor="start"><tspan x="219" dy="0">Dented on</tspan><tspan x="219" dy="21">both sides</tspan></text></svg>

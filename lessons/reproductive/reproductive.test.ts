@@ -5,6 +5,9 @@ import { content, MODELS, SLIDES } from './content';
 import { explain, goal, journey, MEET } from './journey';
 import route from './route.json';
 
+/** What students can read: the differences' book source is for teachers only and is never shown. */
+const shown = (c: typeof content) => ({ ...c, differences: c.differences?.map(({ source: _, ...d }) => d) });
+
 const here = import.meta.dirname;
 const nodes = (file: string): string[] => {
   const b = readFileSync(resolve(here, 'public/models', file));
@@ -86,7 +89,7 @@ describe('the reproductive lesson', () => {
     }
   }, 60_000);
   it('shows students no class or chapter numbers, and draws no scale bar', () => {
-    expect(JSON.stringify(content)).not.toMatch(/\b(class|chapter|grade) \d/i);
+    expect(JSON.stringify(shown(content))).not.toMatch(/\b(class|chapter|grade) \d/i);
     expect(SLIDES.some((s) => s.scale)).toBe(false);
   });
 });

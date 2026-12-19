@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<path d="M150 14 C132 14 124 28 124 44 C124 62 136 74 150 74 C164 74 176 62 176 44 C176 28 168 14 150 14Z M140 74 L140 84 C112 88 100 96 96 118 L84 196 L100 198 L114 124 L116 196 L120 290 L144 290 L148 200 L152 200 L156 290 L180 290 L184 196 L186 124 L200 198 L216 196 L204 118 C200 96 188 88 160 84 L160 74Z" fill="#f7efe6" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/><g opacity="0.25" fill="none" stroke="#c99a10" stroke-width="2.2" stroke-linecap="round">
+<path d="M146 96 C128 98 112 104 104 130 L92 192"/><path d="M154 96 C172 98 188 104 196 130 L208 192"/>
+<path d="M148 186 C140 210 136 250 132 286"/><path d="M152 186 C160 210 164 250 168 286"/>
+<path d="M146 120 L122 128 M154 120 L178 128 M146 146 L124 156 M154 146 L176 156"/>
+<path d="M136 46 L126 58 M164 46 L174 58"/></g><g opacity="1"><ellipse cx="150" cy="40" rx="20" ry="16" fill="#f6cfc0" stroke="#1a1a1a" stroke-width="2"/><rect x="146" y="56" width="8" height="134" rx="4" fill="#f2d66b" stroke="#1a1a1a" stroke-width="1.6"/></g>
+<line x1="162" y1="34" x2="236" y2="30" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="162" cy="34" r="2.2"/><text x="241" y="36" text-anchor="start"><tspan x="241" dy="0">Brain</tspan></text>
+<line x1="152" y1="150" x2="236" y2="130" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="152" cy="150" r="2.2"/><text x="241" y="136" text-anchor="start"><tspan x="241" dy="0">Spinal cord</tspan></text>
+<text x="232" y="210" font-size="17" text-anchor="start" fill="#1a1a1a">In the middle;</text><text x="232" y="230" font-size="17" text-anchor="start" fill="#1a1a1a">skull and</text><text x="232" y="250" font-size="17" text-anchor="start" fill="#1a1a1a">backbone</text><text x="232" y="270" font-size="17" text-anchor="start" fill="#1a1a1a">protect them</text></svg>

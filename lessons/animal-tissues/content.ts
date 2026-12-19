@@ -5,6 +5,7 @@
 import type { CompareView, Credit, Label, LessonContent, PageInfo, Question, Side, Slide } from '../../src/engine/types';
 import crops from './crops.json' with { type: 'json' };
 import type { Kind, Organ } from './tissues';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'tissues', label: 'Body', icon: 'parts', title: 'Four tissues in your body', goal: 'By the end you can say where each of the four tissues is.' },
@@ -225,4 +226,4 @@ export const CREDITS: Credit[] = [
   micro('fat', 'Adipose tissue', 'Connective_Tissue_Adipose_(41066513704).jpg'),
 ];
 
-export const content: LessonContent = { name: 'Animal Tissues', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'Animal Tissues', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

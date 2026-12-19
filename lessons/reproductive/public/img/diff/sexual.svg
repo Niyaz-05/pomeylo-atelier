@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<circle cx="80" cy="96" r="44" fill="#fbe3cf" stroke="#1a1a1a" stroke-width="1.8"/><circle cx="80" cy="96" r="12" fill="#9b6a4a"/>
+<ellipse cx="68" cy="214" rx="12" ry="8" fill="#dfe8f6" stroke="#1a1a1a" stroke-width="1.5"/><circle cx="66" cy="214" r="4" fill="#9b6a4a"/><path d="M56 214 C40 206 30 224 14 214" fill="none" stroke="#1a1a1a" stroke-width="1.8"/>
+<path d="M132 104 L210 136" fill="none" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/><path d="M88 210 L210 162" fill="none" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="268" cy="150" r="46" fill="#fbe3cf" stroke="#1a1a1a" stroke-width="1.8"/><circle cx="268" cy="150" r="13" fill="#9b6a4a"/>
+<line x1="110" y1="70" x2="140" y2="30" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="110" cy="70" r="2.2"/><text x="145" y="36" text-anchor="start"><tspan x="145" dy="0">Female gamete</tspan></text>
+<line x1="80" y1="214" x2="110" y2="262" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="80" cy="214" r="2.2"/><text x="115" y="268" text-anchor="start"><tspan x="115" dy="0">Male gamete</tspan></text>
+<line x1="300" y1="120" x2="328" y2="74" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="300" cy="120" r="2.2"/><text x="333" y="80" text-anchor="start"><tspan x="333" dy="0">Zygote</tspan></text>
+<text x="296" y="230" font-size="17" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Two parents</text>
+<text x="296" y="252" font-size="17" text-anchor="middle" fill="#1a1a1a">Gametes fuse:</text><text x="296" y="272" font-size="17" text-anchor="middle" fill="#1a1a1a">variation</text></svg>

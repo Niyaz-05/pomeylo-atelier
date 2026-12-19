@@ -5,6 +5,7 @@
 import type { Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
 import { arm, both, shin, SKULL_BONES, VERTEBRAE } from './bones';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'parts', label: 'Skeleton', short: 'Bones', icon: 'parts', title: 'The human skeleton', goal: 'By the end you can name the main parts and what some of them protect.' },
@@ -139,4 +140,4 @@ export const CREDITS: Credit[] = [
   { id: 'hand', what: 'X-ray of normal hand by dorsoplantar projection (resized)', by: 'Mikael Häggström, M.D.', licence: 'CC0', url: commons('X-ray_of_normal_hand_by_dorsoplantar_projection.jpg') },
 ];
 
-export const content: LessonContent = { name: 'The Skeleton', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Skeleton', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

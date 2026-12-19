@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<circle cx="170" cy="138" r="104" fill="#fbf6e9" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="170" cy="138" r="62" fill="#ece2f5" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="148" y1="102" x2="148" y2="142" stroke="#d8473c" stroke-width="7" stroke-linecap="round"/><line x1="194" y1="141" x2="194" y2="163" stroke="#3f73c8" stroke-width="7" stroke-linecap="round"/>
+
+<line x1="148" y1="108" x2="300" y2="60" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="148" cy="108" r="2.2"/><text x="305" y="66" text-anchor="start"><tspan x="305" dy="0">One long</tspan></text>
+<line x1="194" y1="146" x2="300" y2="140" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="194" cy="146" r="2.2"/><text x="305" y="146" text-anchor="start"><tspan x="305" dy="0">One short</tspan></text>
+<text x="170" y="282" font-size="19" text-anchor="middle" fill="#1a1a1a">Human gamete: 23</text></svg>

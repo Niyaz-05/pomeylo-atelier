@@ -4,6 +4,7 @@
  * Items for a teacher: NOTES.md.
  */
 import type { Credit, Label, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
+import { DIFFERENCES } from './differences';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 import type { Light } from './paths';
 
@@ -170,4 +171,4 @@ export const CREDITS: Credit[] = [
   credit('potato', 'Potato with sprouts', 'ZooFari', 'Public domain', 'Potato with sprouts.jpg', 'resized and cropped'),
 ];
 
-export const content: LessonContent = { name: 'The Stem', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Stem', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M160 0 L160 76" stroke="#1a1a1a" stroke-width="34" fill="none"/><path d="M160 0 L160 76" stroke="#f4c9ae" stroke-width="30" fill="none"/>
+<path d="M290 206 L400 206" stroke="#1a1a1a" stroke-width="30" fill="none"/><path d="M290 206 L400 206" stroke="#f4c9ae" stroke-width="26" fill="none"/>
+<path id="st" d="M128 70 C70 90 60 190 108 236 C160 278 262 262 302 216 C322 192 302 170 272 180 C242 190 212 190 202 160 C192 130 212 100 192 80 C177 66 152 62 128 70 Z" fill="none" stroke="#1a1a1a" stroke-width="18"/>
+<path d="M128 70 C70 90 60 190 108 236 C160 278 262 262 302 216 C322 192 302 170 272 180 C242 190 212 190 202 160 C192 130 212 100 192 80 C177 66 152 62 128 70 Z" fill="#fbeee4" stroke="#f4c9ae" stroke-width="14"/>
+<path d="M160 0 L160 86" stroke="#fbeee4" stroke-width="14" fill="none"/><path d="M296 206 L400 206" stroke="#fbeee4" stroke-width="12" fill="none"/>
+<circle cx="110" cy="150" r="5" fill="#d9a35b"/><circle cx="140" cy="200" r="5" fill="#d9a35b"/><circle cx="190" cy="226" r="5" fill="#d9a35b"/><circle cx="240" cy="228" r="5" fill="#d9a35b"/><circle cx="120" cy="110" r="5" fill="#d9a35b"/>
+<line x1="172" y1="30" x2="196" y2="26" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="172" cy="30" r="2.2"/><text x="201" y="32" text-anchor="start"><tspan x="201" dy="0">Food pipe</tspan></text>
+<line x1="212" y1="128" x2="236" y2="92" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="212" cy="128" r="2.2"/><text x="241" y="77" text-anchor="start"><tspan x="241" dy="0">Gastric juice:</tspan><tspan x="241" dy="21">acid, pepsin,</tspan><tspan x="241" dy="21">mucus</tspan></text>
+<line x1="150" y1="262" x2="110" y2="268" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="150" cy="262" r="2.2"/><text x="16" y="287" text-anchor="start"><tspan x="16" dy="0">Muscular wall churns food</tspan></text>
+<text x="394" y="246" font-size="17" text-anchor="end" fill="#1a1a1a">To small intestine</text></svg>

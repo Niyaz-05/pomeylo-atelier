@@ -2,6 +2,7 @@
  * Words, labels and parts for the Hormones lesson. Facts: docs/SYLLABUS.md (section 23).
  * Items for a teacher: NOTES.md.
  */
+import { DIFFERENCES } from './differences';
 import type { Credit, Label, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
 
 export const PAGES: PageInfo[] = [
@@ -156,4 +157,4 @@ export const CREDITS: Credit[] = [
   { id: 'thyroid-model', what: 'Thyroid shape, modelled in the Endocrine lab round the 3D Reference Organ Set airway (resized and moved)', by: 'Kristen Browne, Heidi Schlehlein and HuBMAP contributors (airway)', licence: 'CC BY 4.0', url: 'https://doi.org/10.48539/HBM352.BTSQ.586' },
 ];
 
-export const content: LessonContent = { name: 'Hormones', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'Hormones', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

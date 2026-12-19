@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M168 30 Q200 10 232 30 Q200 46 168 30Z" fill="#e9a3bd" stroke="#1a1a1a" stroke-width="2"/>
+<ellipse cx="200" cy="200" rx="80" ry="86" fill="#f6e0b8" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="192" y="34" width="16" height="84" fill="#f6e0b8"/><path d="M192 36 L192 118 M208 36 L208 118" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="160" y1="150" x2="186" y2="150" stroke="#1a1a1a" stroke-width="1.5"/><ellipse cx="212" cy="150" rx="22" ry="16" fill="#fdf6ea" stroke="#1a1a1a" stroke-width="1.4"/><circle cx="220" cy="150" r="4" fill="#f2b6c9" stroke="#1a1a1a"/><line x1="160" y1="200" x2="186" y2="200" stroke="#1a1a1a" stroke-width="1.5"/><ellipse cx="212" cy="200" rx="28" ry="20" fill="#fff" stroke="#1a1a1a" stroke-width="2.4"/><circle cx="220" cy="200" r="6" fill="#f2b6c9" stroke="#1a1a1a"/><line x1="160" y1="250" x2="186" y2="250" stroke="#1a1a1a" stroke-width="1.5"/><ellipse cx="212" cy="250" rx="22" ry="16" fill="#fdf6ea" stroke="#1a1a1a" stroke-width="1.4"/><circle cx="220" cy="250" r="4" fill="#f2b6c9" stroke="#1a1a1a"/>
+<line x1="236" y1="194" x2="300" y2="150" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="236" cy="194" r="2.2"/><text x="305" y="156" text-anchor="start"><tspan x="305" dy="0">Ovule</tspan></text>
+<line x1="222" y1="203" x2="300" y2="214" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="222" cy="203" r="2.2"/><text x="305" y="220" text-anchor="start"><tspan x="305" dy="0">Egg cell</tspan></text>
+<line x1="128" y1="230" x2="100" y2="262" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="128" cy="230" r="2.2"/><text x="95" y="268" text-anchor="end"><tspan x="95" dy="0">Ovary</tspan></text>
+<text x="14" y="40" font-size="17" text-anchor="start" fill="#1a1a1a" font-weight="bold">Before fertilisation</text></svg>

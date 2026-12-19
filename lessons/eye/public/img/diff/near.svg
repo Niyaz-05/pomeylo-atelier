@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<circle cx="290" cy="140" r="80" fill="#fbfaf7" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M221.2 100 Q198.8 140 221.2 180" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M330 71.2 A80 80 0 0 1 330 208.8" fill="none" stroke="#d8473c" stroke-width="4"/>
+<ellipse cx="240.4" cy="140" rx="12.8" ry="33.6" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/>
+<path d="M234.4 106.4 L236.4 82.4 L250.4 79.2 L248.4 106.4Z M234.4 173.6 L236.4 197.6 L250.4 200.8 L248.4 173.6Z" fill="#d9776a" stroke="#1a1a1a" stroke-width="1.2"/>
+<path d="M60 160 L60 112" fill="none" stroke="#1a1a1a" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,128 240.4,112 370,156.2" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="60,128 240.4,140 370,152" fill="none" stroke="#1f8fd6" stroke-width="2"/><polyline points="60,128 240.4,168 370,147.8" fill="none" stroke="#1f8fd6" stroke-width="2"/>
+<line x1="240" y1="106" x2="200" y2="40" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="240" cy="106" r="2.2"/><text x="195" y="46" text-anchor="end"><tspan x="195" dy="0">Lens thick</tspan></text>
+<line x1="246.4" y1="202" x2="150" y2="236" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="246.4" cy="202" r="2.2"/><text x="145" y="231.5" text-anchor="end"><tspan x="145" dy="0">Ciliary muscles</tspan><tspan x="145" dy="21">contract</tspan></text>
+<text x="16" y="180" font-size="18" text-anchor="start" fill="#1a1a1a">Object at</text><text x="16" y="200" font-size="18" text-anchor="start" fill="#1a1a1a" font-weight="bold">25 cm</text>
+<text x="16" y="286" font-size="18" text-anchor="start" fill="#1a1a1a">Near point</text></svg>

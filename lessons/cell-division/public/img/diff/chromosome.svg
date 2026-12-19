@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M50 150 C46 92 104 52 180 56 C256 60 316 98 312 150 C308 206 254 246 180 242 C106 238 54 204 50 150Z" fill="#fbf6e9" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="180" cy="150" r="76" fill="#ece2f5" stroke="#1a1a1a" stroke-width="2"/><circle cx="180" cy="150" r="70" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+
+<g transform="translate(148 120) rotate(-20)"><path d="M-6 -24 Q0 0 -6 24 M6 -24 Q0 0 6 24" fill="none" stroke="#d8473c" stroke-width="6" stroke-linecap="round"/><circle r="3.5" fill="#1a1a1a"/></g><g transform="translate(206 118) rotate(25)"><path d="M-6 -24 Q0 0 -6 24 M6 -24 Q0 0 6 24" fill="none" stroke="#3f73c8" stroke-width="6" stroke-linecap="round"/><circle r="3.5" fill="#1a1a1a"/></g><g transform="translate(150 186) rotate(60)"><path d="M-6 -14 Q0 0 -6 14 M6 -14 Q0 0 6 14" fill="none" stroke="#d8473c" stroke-width="6" stroke-linecap="round"/><circle r="3.5" fill="#1a1a1a"/></g><g transform="translate(210 182) rotate(-50)"><path d="M-6 -14 Q0 0 -6 14 M6 -14 Q0 0 6 14" fill="none" stroke="#3f73c8" stroke-width="6" stroke-linecap="round"/><circle r="3.5" fill="#1a1a1a"/></g>
+<line x1="212" y1="186" x2="200" y2="258" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="212" cy="186" r="2.2"/><text x="200" y="264" text-anchor="middle"><tspan x="200" dy="0"></tspan></text><text x="200" y="282" font-size="19" text-anchor="middle" fill="#1a1a1a">Chromosomes: short, thick rods</text>
+<line x1="126" y1="104" x2="70" y2="26" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="126" cy="104" r="2.2"/><text x="75" y="32" text-anchor="start"><tspan x="75" dy="0">Nucleus</tspan></text></svg>

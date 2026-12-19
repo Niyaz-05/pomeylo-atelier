@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<circle cx="250" cy="150" r="100" fill="#fbfaf7" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M300 64 A100 100 0 0 1 300 236" fill="none" stroke="#d8473c" stroke-width="5"/>
+<path d="M350 138 L390 136 L390 164 L350 162Z" fill="#f2d66b" stroke="#1a1a1a" stroke-width="1.6"/>
+<g opacity="0.35"><path d="M164 100 Q122 150 164 200" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="1.6"/></g>
+<path d="M170 94 L174 128 M170 206 L174 172" stroke="#6b4a26" stroke-width="6"/>
+<g opacity="1"><ellipse cx="188" cy="150" rx="14" ry="36" fill="#cfe6f3" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M184 114 L186 84 L200 80 L198 116Z M184 186 L186 216 L200 220 L198 184Z" fill="#d9776a" stroke="#1a1a1a" stroke-width="1.2"/></g>
+<line x1="196" y1="150" x2="120" y2="40" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="196" cy="150" r="2.2"/><text x="115" y="46" text-anchor="end"><tspan x="115" dy="0">Eye lens</tspan></text>
+<line x1="196" y1="216" x2="130" y2="270" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="196" cy="216" r="2.2"/><text x="125" y="265.5" text-anchor="end"><tspan x="125" dy="0">Ciliary</tspan><tspan x="125" dy="21">muscles</tspan></text>
+<text x="268" y="268" font-size="18" text-anchor="start" fill="#1a1a1a">Fine adjustment</text><text x="268" y="290" font-size="18" text-anchor="start" fill="#1a1a1a">of focus</text></svg>

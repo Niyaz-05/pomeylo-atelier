@@ -86,7 +86,7 @@ export function UrineScreen({ page, webgl }: ScreenProps) {
             </div>
             <div className="meter" aria-live="polite">
               <p><b>{say.head}</b></p>
-              <div role="img" aria-label={`${AMOUNT[out.amount]}`} style={{ height: 8, borderRadius: 4, background: '#0b100c' }}>
+              <div role="img" aria-label={`${AMOUNT[out.amount]}`} style={{ height: 8, borderRadius: 4, background: '#ebe9e4' }}>
                 <div style={{ height: '100%', borderRadius: 4, width: `${BAR[out.amount]}%`, background: setting.water === 'short' ? '#d99a1e' : setting.water === 'spare' ? '#f5e9a0' : '#ecc94a', transition: 'width 0.4s' }} />
               </div>
               <p>{say.why}</p>

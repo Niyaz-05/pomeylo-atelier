@@ -4,6 +4,7 @@
  */
 import type { CompareView, Credit, LessonContent, ModelData, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { TissueLook } from '../../src/engine/three/tissue';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'body', label: 'Body', icon: 'parts', title: 'The body’s waste removers', goal: 'By the end you can name the four parts of the urinary system.' },
@@ -156,4 +157,4 @@ export const CREDITS: Credit[] = [
   { id: 'dialysis', what: 'B. Braun Dialog dialysis machine (resized)', by: 'Jonas@sodratornet.se', licence: 'CC BY-SA 4.0', url: commons('Dialog-dialysis-machine-b-braun.jpg') },
 ];
 
-export const content: LessonContent = { name: 'The Kidney', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Kidney', pages: PAGES, credits: CREDITS, models: MODELS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

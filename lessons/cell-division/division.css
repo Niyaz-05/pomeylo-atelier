@@ -19,7 +19,7 @@
 .tally b { color: var(--accent); font-variant-numeric: tabular-nums; }
 .numbers { display: flex; gap: 8px; }
 .numbers button { flex: 1; font-weight: 700; }
-.numbers button[data-mark='wrong'] { background: #4d2119; border-color: #ff7a5c; }
+.numbers button[data-mark='wrong'] { background: #fdeae4; border-color: #d4532e; color: #8a2a10; }
 
 @media (max-width: 600px) and (max-aspect-ratio: 1/1) {
   /* The comparison table has four rows: give it a little more room than the photos. */

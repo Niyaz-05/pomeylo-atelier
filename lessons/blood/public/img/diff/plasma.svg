@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<g opacity="1"><rect x="34" y="44" width="48" height="110" fill="#f6e3a1"/></g>
+<g opacity="0.3"><path d="M34 154 L82 154 L82 250 A24 24 0 0 1 34 250Z" fill="#d8473c"/></g>
+<path d="M30 24 L30 250 A28 28 0 0 0 86 250 L86 24" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+<line x1="34" y1="154" x2="82" y2="154" stroke="#1a1a1a" stroke-width="1.2"/>
+<text x="96" y="80" font-size="17" text-anchor="start" fill="#1a1a1a" font-weight="bold">Plasma</text><text x="96" y="100" font-size="16" text-anchor="start" fill="#1a1a1a">55%</text><text x="96" y="238" font-size="17" text-anchor="start" fill="#1a1a1a">Cells</text><text x="96" y="258" font-size="16" text-anchor="start" fill="#1a1a1a">45%</text>
+<line x1="82" y1="44" x2="196" y2="70" stroke="#1a1a1a" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="82" y1="154" x2="196" y2="230" stroke="#1a1a1a" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="282" cy="150" r="92" fill="#f6e3a1" stroke="#1a1a1a" stroke-width="2"/><circle cx="240" cy="100" r="5" fill="#3f73c8"/><circle cx="272" cy="84" r="5" fill="#7bb661"/><circle cx="306" cy="96" r="5" fill="#d8473c"/><circle cx="328" cy="112" r="5" fill="#8a8a8a"/><circle cx="236" cy="208" r="5" fill="#7bb661"/><circle cx="266" cy="224" r="5" fill="#d8473c"/><circle cx="300" cy="222" r="5" fill="#3f73c8"/><circle cx="330" cy="202" r="5" fill="#8a8a8a"/>
+<text x="282" y="142" font-size="17" text-anchor="middle" fill="#1a1a1a">Watery liquid</text><text x="282" y="164" font-size="17" text-anchor="middle" fill="#1a1a1a">with dissolved</text><text x="282" y="186" font-size="17" text-anchor="middle" fill="#1a1a1a">food, salts, wastes</text></svg>

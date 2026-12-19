@@ -6,6 +6,7 @@
 import type { CompareView, Credit, Label, LessonContent, ModelPart, PageInfo, Question, Slide } from '../../src/engine/types';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 import { chromatids, type Kind, type V } from './division';
+import { DIFFERENCES } from './differences';
 
 export const PAGES: PageInfo[] = [
   { id: 'mitosis', label: 'Mitosis', icon: 'parts', title: 'One cell becomes two', goal: 'By the end you can say how mitosis makes two matching cells.' },
@@ -264,4 +265,4 @@ export const CREDITS: Credit[] = [
   { id: 'cancer', what: 'Low-grade colorectal adenocarcinoma, low magnification (two parts cut out, resized)', by: 'CoRus13', licence: 'CC BY-SA 4.0', url: commons('Low-grade colorectal adenocarcinoma, low mag.jpg') },
 ];
 
-export const content: LessonContent = { name: 'Cell Division', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ };
+export const content: LessonContent = { name: 'Cell Division', pages: PAGES, credits: CREDITS, slides: SLIDES, compare: COMPARE, quiz: QUIZ, differences: DIFFERENCES };

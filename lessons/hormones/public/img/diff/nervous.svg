@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+<circle cx="46" cy="110" r="13" fill="#fbeee4" stroke="#1a1a1a" stroke-width="1.6"/><circle cx="46" cy="110" r="4" fill="#9b6a4a"/>
+<path d="M33 110 l-16 -10 M33 110 l-16 10 M38 100 l-8 -14" stroke="#c9852c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="59" y="107" width="104" height="6" fill="#f2d66b" stroke="#1a1a1a" stroke-width="1"/><circle cx="196" cy="110" r="13" fill="#fbeee4" stroke="#1a1a1a" stroke-width="1.6"/><circle cx="196" cy="110" r="4" fill="#9b6a4a"/>
+<path d="M183 110 l-16 -10 M183 110 l-16 10 M188 100 l-8 -14" stroke="#c9852c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="209" y="107" width="70" height="6" fill="#f2d66b" stroke="#1a1a1a" stroke-width="1"/>
+<path d="M280 70 C330 66 380 80 384 110 C380 140 330 154 280 150 C270 130 270 90 280 70Z" fill="#f4c9ae" stroke="#1a1a1a" stroke-width="1.8"/>
+<path d="M296 88 L370 92 M292 110 L376 110 M296 132 L370 128" stroke="#d99a7a" stroke-width="1.2"/>
+<path d="M40 168 L270 168" fill="none" stroke="#d8473c" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="196" font-size="18" text-anchor="start" fill="#d8473c">Electrical impulse along nerves</text>
+<line x1="166" y1="110" x2="176" y2="56" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="166" cy="110" r="2.2"/><text x="181" y="62" text-anchor="start"><tspan x="181" dy="0">Synapse</tspan></text>
+<line x1="330" y1="140" x2="340" y2="210" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="330" cy="140" r="2.2"/><text x="335" y="216" text-anchor="end"><tspan x="335" dy="0">Muscle</tspan></text>
+<text x="20" y="252" font-size="18" text-anchor="start" fill="#1a1a1a">Fast; reaches only the</text><text x="20" y="274" font-size="18" text-anchor="start" fill="#1a1a1a">cells the nerve joins</text></svg>

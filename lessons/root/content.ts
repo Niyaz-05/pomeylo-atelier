@@ -3,6 +3,7 @@
  * Facts: docs/SYLLABUS.md (section 7, Root). Items for a teacher: NOTES.md.
  */
 import type { Credit, LessonContent, PageInfo, Question, Slide } from '../../src/engine/types';
+import { DIFFERENCES } from './differences';
 import type { CodePart } from '../../src/engine/three/CodeStage';
 import type { RootId } from './root';
 
@@ -147,4 +148,4 @@ export const CREDITS: Credit[] = [
   credit('potato', 'Sprouting sweet potatoes', 'Батат.jpg', 'ZakharLinnik', 'CC BY 4.0'),
 ];
 
-export const content: LessonContent = { name: 'The Root', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ };
+export const content: LessonContent = { name: 'The Root', pages: PAGES, credits: CREDITS, slides: SLIDES, quiz: QUIZ, differences: DIFFERENCES };

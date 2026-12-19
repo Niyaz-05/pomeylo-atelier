@@ -4,6 +4,9 @@ import { describe, expect, it } from 'vitest';
 import { content, PARTS, SLIDES } from './content';
 import { explain, goals, GROWS, JOINS, LANDS, life, naming, type Source } from './pollination';
 
+/** What students can read: the differences' book source is for teachers only and is never shown. */
+const shown = (c: typeof content) => ({ ...c, differences: c.differences?.map(({ source: _, ...d }) => d) });
+
 const SOURCES: Source[] = ['self', 'same-plant', 'other-plant', 'none'];
 const POLLEN = SOURCES.filter((s) => s !== 'none');
 
@@ -104,7 +107,7 @@ describe('the flower lesson', () => {
   }, 60_000);
   it('shows students no class or chapter numbers', () => {
     const screen = readFileSync(resolve(import.meta.dirname, 'SeedScreen.tsx'), 'utf8');
-    for (const words of [JSON.stringify(content), screen]) expect(words).not.toMatch(/\b(class|chapter|grade) \d/i);
+    for (const words of [JSON.stringify(shown(content)), screen]) expect(words).not.toMatch(/\b(class|chapter|grade) \d/i);
   });
   it('never speaks of one book against another', () => {
     const files = ['SeedScreen.tsx', 'FlowerScreen.tsx', 'pollination.ts'].map((f) => readFileSync(resolve(import.meta.dirname, f), 'utf8'));

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1a1a1a">
+<rect width="400" height="300" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>
+
+<path d="M40 120 L210 150 L204 176 L36 146Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="214" cy="166" r="16" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M222 150 L300 66 L318 80 L232 172Z" fill="#f3ead8" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M60 116 C90 70 170 70 220 104 C232 112 238 116 244 118 L240 128 C200 128 150 132 110 128 C84 126 66 124 60 116Z" fill="#d9776a" stroke="#1a1a1a" stroke-width="1.8"/>
+<path d="M60 116 L44 120 M244 120 L256 112" stroke="#f7f3e8" stroke-width="5"/><path d="M60 116 L44 120 M244 120 L256 112" stroke="#1a1a1a" stroke-width="1" opacity="0.5"/>
+<path d="M190 80 C230 40 280 36 300 40" fill="none" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="92" x2="120" y2="40" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="150" cy="92" r="2.2"/><text x="120" y="34" text-anchor="middle"><tspan x="120" dy="0">Biceps (on bones)</tspan></text>
+<line x1="250" y1="116" x2="300" y2="150" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="250" cy="116" r="2.2"/><text x="305" y="156" text-anchor="start"><tspan x="305" dy="0">Tendon</tspan></text>
+<line x1="120" y1="140" x2="110" y2="236" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="120" cy="140" r="2.2"/><text x="115" y="242" text-anchor="start"><tspan x="115" dy="0">Upper arm bone</tspan></text>
+<line x1="280" y1="100" x2="300" y2="236" stroke="#1a1a1a" stroke-width="1.2"/><circle cx="280" cy="100" r="2.2"/><text x="305" y="242" text-anchor="start"><tspan x="305" dy="0">Forearm</tspan></text></svg>
